@@ -3,7 +3,7 @@
 // @name         DouyuEx-斗鱼直播间增强插件
 // @namespace    https://github.com/qianjiachun
 // @icon         data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB3aWR0aD0iMTA4cHgiIGhlaWdodD0iMTA4cHgiIHZpZXdCb3g9IjAgMCAxMDggMTA4IiB2ZXJzaW9uPSIxLjEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiPgogICAgPHRpdGxlPueyvueBteeQgzwvdGl0bGU+CiAgICA8ZyBpZD0i6aG16Z2iLTEiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxIiBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPgogICAgICAgIDxnIGlkPSLnsr7ngbXnkIMiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAuODMwNzY5LCAwLjgzMDc2OSkiIGZpbGwtcnVsZT0ibm9uemVybyI+CiAgICAgICAgICAgIDxwYXRoIGQ9Ik01My4xNjkyMzA3LDEwNi4zMzg0NjEgQzIzLjgyNzY5MjIsMTA2LjMzODQ2MSAwLDgyLjUxMDc2OTIgMCw1My4xNjkyMzA3IEMwLDUxLjAwMzA3NjkgMS43NzIzMDc3NSw0OS4yMzA3NjkyIDMuOTM4NDYxNSw0OS4yMzA3NjkyIEwzMy40NzY5MjMsNDkuMjMwNzY5MiBDMzUuNjQzMDc2OSw0OS4yMzA3NjkyIDM3LjQxNTM4NDUsNTEuMDAzMDc3IDM3LjQxNTM4NDYsNTMuMTY5MjMwNyBDMzcuNDE1Mzg0Niw2MS44MzM4NDYxIDQ0LjUwNDYxNTQsNjguOTIzMDc2OSA1My4xNjkyMzA3LDY4LjkyMzA3NjkgQzYxLjgzMzg0NjEsNjguOTIzMDc2OSA2OC45MjMwNzY5LDYxLjgzMzg0NjEgNjguOTIzMDc2OSw1My4xNjkyMzA3IEM2OC45MjMwNzY5LDUxLjAwMzA3NjkgNzAuNjk1Mzg0Niw0OS4yMzA3NjkyIDcyLjg2MTUzODUsNDkuMjMwNzY5MiBMMTAyLjQsNDkuMjMwNzY5MiBDMTA0LjU2NjE1NCw0OS4yMzA3NjkyIDEwNi4zMzg0NjEsNTEuMDAzMDc3IDEwNi4zMzg0NjEsNTMuMTY5MjMwNyBDMTA2LjMzODQ2MSw4Mi41MTA3NjkyIDgyLjUxMDc2OTIsMTA2LjMzODQ2MSA1My4xNjkyMzA3LDEwNi4zMzg0NjEgWiIgaWQ9Iui3r+W+hCIgZmlsbD0iIzMzMzYzQSI+PC9wYXRoPgogICAgICAgICAgICA8cGF0aCBkPSJNOC4wNzM4NDYxMiw1Ny4xMDc2OTIyIEMxMC4wNDMwNzY5LDgwLjI0NjE1MzcgMjkuNTM4NDYxNSw5OC40NjE1Mzg1IDUzLjE2OTIzMDcsOTguNDYxNTM4NSBDNzYuOCw5OC40NjE1Mzg1IDk2LjI5NTM4NDYsODAuMjQ2MTUzOSA5OC4yNjQ2MTU0LDU3LjEwNzY5MjIgTDc2LjUwNDYxNTQsNTcuMTA3NjkyMiBDNzQuNjMzODQ2MSw2OC4yMzM4NDYxIDY0Ljg4NjE1MzksNzYuOCA1My4xNjkyMzA3LDc2LjggQzQxLjQ1MjMwNzYsNzYuOCAzMS43MDQ2MTU0LDY4LjIzMzg0NjEgMjkuODMzODQ2MSw1Ny4xMDc2OTIyIEw4LjA3Mzg0NjEyLDU3LjEwNzY5MjIgWiIgaWQ9Iui3r+W+hCIgZmlsbD0iI0ZGRkZGRiI+PC9wYXRoPgogICAgICAgICAgICA8cGF0aCBkPSJNNTMuMTY5MjMwOCwzLjkzODQ2MTUgQzI1Ljk5Mzg0NjEsMy45Mzg0NjE1IDMuOTM4NDYxNSwyNS45OTM4NDYxIDMuOTM4NDYxNSw1My4xNjkyMzA3IEwzMy40NzY5MjMsNTMuMTY5MjMwNyBDMzMuNDc2OTIzLDQyLjMzODQ2MTUgNDIuMzM4NDYxNSwzMy40NzY5MjMgNTMuMTY5MjMwOCwzMy40NzY5MjMgQzY0LDMzLjQ3NjkyMyA3Mi44NjE1Mzg1LDQyLjMzODQ2MTUgNzIuODYxNTM4NSw1My4xNjkyMzA3IEwxMDIuNCw1My4xNjkyMzA3IEMxMDIuNCwyNS45OTM4NDYxIDgwLjM0NDYxNTQsMy45Mzg0NjE1IDUzLjE2OTIzMDgsMy45Mzg0NjE1IFoiIGlkPSLot6/lvoQiIGZpbGw9IiNENjA5MDkiPjwvcGF0aD4KICAgICAgICAgICAgPHBhdGggZD0iTTEwMi40LDU3LjEwNzY5MjIgTDcyLjg2MTUzODUsNTcuMTA3NjkyMiBDNzAuNjk1Mzg0Niw1Ny4xMDc2OTIyIDY4LjkyMzA3Nyw1NS4zMzUzODQ1IDY4LjkyMzA3NjksNTMuMTY5MjMwNyBDNjguOTIzMDc2OSw0NC41MDQ2MTU0IDYxLjgzMzg0NjEsMzcuNDE1Mzg0NiA1My4xNjkyMzA3LDM3LjQxNTM4NDYgQzQ0LjUwNDYxNTQsMzcuNDE1Mzg0NiAzNy40MTUzODQ2LDQ0LjUwNDYxNTQgMzcuNDE1Mzg0Niw1My4xNjkyMzA3IEMzNy40MTUzODQ2LDU1LjMzNTM4NDYgMzUuNjQzMDc2OSw1Ny4xMDc2OTIyIDMzLjQ3NjkyMyw1Ny4xMDc2OTIyIEwzLjkzODQ2MTUsNTcuMTA3NjkyMiBDMS43NzIzMDc2Miw1Ny4xMDc2OTIyIDAsNTUuMzM1Mzg0NSAwLDUzLjE2OTIzMDcgQzAsMjMuODI3NjkyMiAyMy44Mjc2OTIzLDAgNTMuMTY5MjMwNywwIEM4Mi41MTA3NjkyLDAgMTA2LjMzODQ2MSwyMy44Mjc2OTIyIDEwNi4zMzg0NjEsNTMuMTY5MjMwNyBDMTA2LjMzODQ2MSw1NS4zMzUzODQ2IDEwNC41NjYxNTQsNTcuMTA3NjkyMiAxMDIuNCw1Ny4xMDc2OTIyIFoiIGlkPSLot6/lvoQiIGZpbGw9IiMzMzM2M0EiPjwvcGF0aD4KICAgICAgICAgICAgPHBhdGggZD0iTTc2LjUwNDYxNTQsNDkuMjMwNzY5MyBMOTguMzYzMDc2OSw0OS4yMzA3NjkzIEM5Ni4yOTUzODQ2LDI2LjA5MjMwNzYgNzYuOCw3Ljg3NjkyMyA1My4xNjkyMzA3LDcuODc2OTIzIEMyOS41Mzg0NjE1LDcuODc2OTIzIDEwLjA0MzA3NjksMjYuMDkyMzA3NiA4LjA3Mzg0NjEyLDQ5LjIzMDc2OTMgTDI5LjkzMjMwNzYsNDkuMjMwNzY5MyBDMzEuNzA0NjE1NCwzOC4xMDQ2MTU0IDQxLjQ1MjMwNzYsMjkuNTM4NDYxNSA1My4xNjkyMzA3LDI5LjUzODQ2MTUgQzY0Ljg4NjE1MzksMjkuNTM4NDYxNSA3NC42MzM4NDYxLDM4LjEwNDYxNTQgNzYuNTA0NjE1NCw0OS4yMzA3NjkzIEw3Ni41MDQ2MTU0LDQ5LjIzMDc2OTMgWiIgaWQ9Iui3r+W+hCIgZmlsbD0iI0Q2MDkwOSI+PC9wYXRoPgogICAgICAgICAgICA8cGF0aCBkPSJNNTMuMTY5MjMwNyw3Ni44IEM0MC4xNzIzMDc2LDc2LjggMjkuNTM4NDYxNSw2Ni4xNjYxNTM5IDI5LjUzODQ2MTUsNTMuMTY5MjMwNyBDMjkuNTM4NDYxNSw0MC4xNzIzMDc2IDQwLjE3MjMwNzYsMjkuNTM4NDYxNSA1My4xNjkyMzA3LDI5LjUzODQ2MTUgQzY2LjE2NjE1MzksMjkuNTM4NDYxNSA3Ni44LDQwLjE3MjMwNzYgNzYuOCw1My4xNjkyMzA3IEM3Ni44LDY2LjE2NjE1MzkgNjYuMTY2MTUzOSw3Ni44IDUzLjE2OTIzMDcsNzYuOCBaIiBpZD0i6Lev5b6EIiBmaWxsPSIjMzMzNjNBIj48L3BhdGg+CiAgICAgICAgICAgIDxwYXRoIGQ9Ik01My4xNjkyMzA3LDM3LjQxNTM4NDYgQzQ0LjUwNDYxNTQsMzcuNDE1Mzg0NiAzNy40MTUzODQ2LDQ0LjUwNDYxNTQgMzcuNDE1Mzg0Niw1My4xNjkyMzA3IEMzNy40MTUzODQ2LDYxLjgzMzg0NjEgNDQuNTA0NjE1NCw2OC45MjMwNzY5IDUzLjE2OTIzMDcsNjguOTIzMDc2OSBDNjEuODMzODQ2MSw2OC45MjMwNzY5IDY4LjkyMzA3NjksNjEuODMzODQ2MSA2OC45MjMwNzY5LDUzLjE2OTIzMDcgQzY4LjkyMzA3NjksNDQuNTA0NjE1NCA2MS44MzM4NDYxLDM3LjQxNTM4NDYgNTMuMTY5MjMwNywzNy40MTUzODQ2IEw1My4xNjkyMzA3LDM3LjQxNTM4NDYgWiIgaWQ9Iui3r+W+hCIgZmlsbD0iI0ZGRkZGRiI+PC9wYXRoPgogICAgICAgICAgICA8cGF0aCBkPSJNNDMuMzIzMDc2OSw1My4xNjkyMzA3IEM0My4zMjMwNzY5LDU4LjYwNzExMTQgNDcuNzMxMzUwMSw2My4wMTUzODQ2IDUzLjE2OTIzMDcsNjMuMDE1Mzg0NiBDNTguNjA3MTExNCw2My4wMTUzODQ2IDYzLjAxNTM4NDYsNTguNjA3MTExNCA2My4wMTUzODQ2LDUzLjE2OTIzMDcgQzYzLjAxNTM4NDYsNDcuNzMxMzUwMSA1OC42MDcxMTE0LDQzLjMyMzA3NjkgNTMuMTY5MjMwNyw0My4zMjMwNzY5IEM0Ny43MzEzNTAxLDQzLjMyMzA3NjkgNDMuMzIzMDc2OSw0Ny43MzEzNTAxIDQzLjMyMzA3NjksNTMuMTY5MjMwNyBaIiBpZD0i6Lev5b6EIiBmaWxsPSIjMzMzNjNBIj48L3BhdGg+CiAgICAgICAgPC9nPgogICAgPC9nPgo8L3N2Zz4=
-// @version      2026.05.20.01
+// @version      2026.06.03.01
 // @description  斗鱼直播间增强插件，功能：弹幕自动变色防检测循环发送 一键续牌 查看真实人数/查看主播数据 已播时长 一键签到(直播间/车队/鱼吧/客户端) 一键领取鱼粮(宝箱/气泡/任务) 一键寻宝 送出指定数量的礼物 一键清空背包 屏蔽广告 调节弹幕大小 自动更新 同屏画中画/多直播间小窗观看/可在斗鱼看多个平台直播(虎牙/b站) 获取真实直播流地址 自动抢礼物红包 背包信息扩展 简洁模式 夜间模式 开播提醒 幻神模式 关键词回复 关键词禁言 自动谢礼物 自动抢宝箱 弹幕右键信息扩展 防止下播自动跳转 影院模式 直播时间流控制 弹幕投票 直播滤镜 直播音频流 账号多开/切换 显示粉丝牌获取日期 月消费数据显示 弹幕时速 相机截图录制gif 全景播放器 斗鱼视频下载/弹幕ass下载 直播画面局部缩放 全站抽奖信息 直播音效增强 阻止P2P上传 显示贡献榜贡献值 恢复弹幕显示 斗鱼视频弹幕高能进度条 检测弹幕是否发送成功 查看主播配置信息 自动网页全屏 自动最高画质 弹幕无限收藏 收藏弹幕搜索 支持弹幕带图片 屏蔽弹幕背景 弹幕+1 房间VIP到期提醒 自动钓鱼 防止自动暂停直播 恢复已关闭鱼吧 弹幕小尾巴 屏蔽重复弹幕 画质增强 画中画增强
 // @author       小淳
 // @match			*://*.douyu.com/0*
@@ -59,6 +59,7 @@
 // ==/UserScript==
 function init() {
     initPkg_Shield_RemoveRepeatedDanmaku_ScriptHook();
+    initPkg_ShowDanmaku_ScriptHook();
     initScriptHook();
     initPkg_Night_Set_Fast();
     initResponseHook();
@@ -1371,7 +1372,7 @@ function initStyles() {
     background: rgba(0,0,0,0.7);
     position: absolute;
     right: 20px;
-    bottom: 190px;
+    bottom: 240px;
     z-index: 10;
     width: 60px;
     height: 60px;
@@ -2028,6 +2029,17 @@ function initStyles() {
     height: 20px;
     display: block;
     flex-shrink: 0;
+}
+
+.vtoolbar-menu__item-icon--compact svg,
+.vtoolbar-menu__item-icon--compact .icon {
+    width: 16px;
+    height: 16px;
+}
+
+.vtoolbar-menu__item-icon .vtoolbar-menu__icon-pip {
+    width: 18px;
+    height: 18px;
 }
 
 .vtoolbar-menu__item-label {
@@ -3206,14 +3218,16 @@ function AudioLine_insertIcon() {
     }
 }
 
-function initPkg_AudioLine_Func() {
-    document.getElementById("ex-audio-line").addEventListener("click", function() {
-        let pause = getValidDom([ ".pause-c594e8", ".icon-c8be96" ]);
-        if (pause) pause.click();
-        getRealLive_Douyu(rid, true, false, "1428", lurl => {
-            createNewAudio_Douyu(videoPlayerArr.length, rid);
-        });
+function AudioLine_switch() {
+    let pause = getValidDom([ ".pause-c594e8", ".icon-c8be96" ]);
+    if (pause) pause.click();
+    getRealLive_Douyu(rid, true, false, "1428", lurl => {
+        createNewAudio_Douyu(videoPlayerArr.length, rid);
     });
+}
+
+function initPkg_AudioLine_Func() {
+    document.getElementById("ex-audio-line").addEventListener("click", AudioLine_switch);
 }
 
 function initPkg_AutoAnchorStar() {
@@ -4054,12 +4068,14 @@ function CopyRealLive_copyUrl(qn) {
     });
 }
 
+function CopyRealLive_copySelected() {
+    if (document.querySelectorAll(".tipItem-898596 > ul > li").length > 0) document.querySelectorAll(".tipItem-898596 > ul > li").forEach(item => {
+        if (item.className.includes("selected")) CopyRealLive_copyUrl(CopyRealLive_getQn(item.innerText));
+    }); else CopyRealLive_copyUrl(0);
+}
+
 function initPkg_CopyRealLive_Func() {
-    document.getElementById("copy-real-live").addEventListener("click", function() {
-        if (document.querySelectorAll(".tipItem-898596 > ul > li").length > 0) document.querySelectorAll(".tipItem-898596 > ul > li").forEach(item => {
-            if (item.className.includes("selected")) CopyRealLive_copyUrl(CopyRealLive_getQn(item.innerText));
-        }); else CopyRealLive_copyUrl(0);
-    });
+    document.getElementById("copy-real-live").addEventListener("click", CopyRealLive_copySelected);
     let titNode = document.getElementsByClassName("RecommendViewTit-04ebd8");
     let tit = "";
     if (titNode.length > 0) tit = titNode[0].innerText + "\n";
@@ -5968,16 +5984,19 @@ function FansContinue_insertIcon() {
 
 function initPkg_FansContinue_Func() {
     document.getElementsByClassName("fans-continue")[0].addEventListener("click", function() {
+        const saved = localStorage.getItem("ExSave_FansContinue");
+        const defValue = null != saved ? saved : "1";
         PostbirdAlertBox.prompt({
             title: "每个直播间赠送几根荧光棒？(输入0则平均赠送)",
             okBtn: "确定",
             cancelBtn: "取消",
-            defaultValue: "1",
+            defaultValue: defValue,
             contentColor: "rgb(51,51,51)",
             onConfirm: function(res) {
                 if (null == res) return;
                 let sendNum = Number(res);
                 if (Number.isNaN(sendNum) || sendNum < 0) return;
+                localStorage.setItem("ExSave_FansContinue", String(res));
                 FansContinue_startSend(sendNum);
             },
             onCancel: function() {}
@@ -11216,9 +11235,21 @@ function initPkg_Shield_Enable() {
     initPkg_Shield_RemoveDanmakuBackground();
 }
 
+function replacePlayerBarrage(text) {
+    if (-1 === text.indexOf("player_barrage")) return text;
+    return text.replace(/player_barrage\\":0/g, 'player_barrage\\":1').replace(/"player_barrage":0/g, '"player_barrage":1');
+}
+
+function initPkg_ShowDanmaku_ScriptHook() {
+    scriptHook({
+        inline: true,
+        callback: replacePlayerBarrage
+    });
+}
+
 function initPkg_ShowDanmaku() {
     responseHook((url, text) => {
-        if (-1 !== url.indexOf("/betard")) return text.replace('player_barrage":0', 'player_barrage":1');
+        if (-1 !== url.indexOf("/betard")) return replacePlayerBarrage(text);
         return text;
     });
 }
@@ -12022,7 +12053,7 @@ function initPkg_Statistics() {
     s.parentNode.insertBefore(hm, s);
 }
 
-var curVersion = "2026.05.20.01";
+var curVersion = "2026.06.03.01";
 
 var isNeedUpdate = false;
 
@@ -12751,6 +12782,8 @@ let pipVisRecoverHandler = null;
 
 let pipFrameStallTimer = null;
 
+let pipFullscreenListenerBound = false;
+
 const PIP_MENU_SVG_NATIVE = `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="2" stroke="currentColor" stroke-width="1.5"/><rect x="13" y="13" width="7" height="5" rx="1" stroke="currentColor" stroke-width="1.5"/></svg>`;
 
 const PIP_MENU_SVG_ENHANCED = `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M7 10h5.5M7 13h3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>`;
@@ -12773,10 +12806,12 @@ function PictureInPictureControl_applyDanmakuStyle(pipWindow) {
     if (layer) {
         layer.style.opacity = String(opacity);
         layer.style.visibility = visible ? "visible" : "hidden";
+        if (!visible) while (layer.firstChild) layer.removeChild(layer.firstChild);
     }
     if (combo) {
         combo.style.opacity = String(opacity);
         combo.style.display = visible ? "" : "none";
+        if (!visible) combo.textContent = "";
     }
 }
 
@@ -13048,11 +13083,25 @@ function initPkg_PictureInPictureControl() {
 function initPkg_PictureInPictureControl_Dom() {
     PictureInPictureControl_ensureMenuPanel();
     PictureInPictureControl_startDocObserver();
-    if (pipControlbarHook) pipControlbarHook.closeHook();
+    if (!pipFullscreenListenerBound) {
+        pipFullscreenListenerBound = true;
+        document.addEventListener("fullscreenchange", PictureInPictureControl_onFullscreenChange, true);
+        document.addEventListener("webkitfullscreenchange", PictureInPictureControl_onFullscreenChange, true);
+        document.addEventListener("mozfullscreenchange", PictureInPictureControl_onFullscreenChange, true);
+        document.addEventListener("MSFullscreenChange", PictureInPictureControl_onFullscreenChange, true);
+    }
+    PictureInPictureControl_resetControlbarHook();
+    PictureInPictureControl_tryBindPipButton();
+}
+
+function PictureInPictureControl_resetControlbarHook() {
+    if (pipControlbarHook) {
+        pipControlbarHook.closeHook();
+        pipControlbarHook = null;
+    }
     const controlbar = document.getElementById("js-player-controlbar");
     if (!controlbar) return;
     pipControlbarHook = new DomHook("#js-player-controlbar", true, PictureInPictureControl_onControlbarMutation);
-    PictureInPictureControl_tryBindPipButton();
 }
 
 function PictureInPictureControl_isPipBindingValid() {
@@ -13062,7 +13111,7 @@ function PictureInPictureControl_isPipBindingValid() {
 
 function PictureInPictureControl_stopDocObserver() {
     if (pipDocObserver) {
-        pipDocObserver.disconnect();
+        if ("function" === typeof pipDocObserver.closeHook) pipDocObserver.closeHook(); else pipDocObserver.disconnect?.();
         pipDocObserver = null;
     }
     if (null != pipDocSyncRaf) {
@@ -13073,7 +13122,7 @@ function PictureInPictureControl_stopDocObserver() {
 
 function PictureInPictureControl_startDocObserver() {
     if (pipDocObserver || PictureInPictureControl_isPipBindingValid()) return;
-    pipDocObserver = new MutationObserver(records => {
+    pipDocObserver = new DomHook("body", true, records => {
         if (PictureInPictureControl_isPipBindingValid()) {
             PictureInPictureControl_stopDocObserver();
             return;
@@ -13098,10 +13147,6 @@ function PictureInPictureControl_startDocObserver() {
         }
         if (!pipTooltipAdded) return;
         PictureInPictureControl_scheduleDocSync();
-    });
-    pipDocObserver.observe(document.body, {
-        childList: true,
-        subtree: true
     });
 }
 
@@ -13141,8 +13186,10 @@ function PictureInPictureControl_syncControlbar() {
 
 function PictureInPictureControl_onControlbarMutation(mutations) {
     if (PictureInPictureControl_isPipBindingValid()) return;
+    PictureInPictureControl_resetControlbarHook();
     if (pipNativeTriggerBtn && !pipNativeTriggerBtn.isConnected) pipNativeTriggerBtn = null;
     if (mutations && !PictureInPictureControl_mutationsMayAffectPip(mutations)) return;
+    PictureInPictureControl_startDocObserver();
     PictureInPictureControl_scheduleControlbarSync();
 }
 
@@ -13248,7 +13295,18 @@ function PictureInPictureControl_onPipBtnEnter(e) {
     PictureInPictureControl_showMenu(pipMenuAnchorBtn);
 }
 
+function PictureInPictureControl_onFullscreenChange() {
+    PictureInPictureControl_ensureMenuPanel();
+    PictureInPictureControl_resetControlbarHook();
+    PictureInPictureControl_startDocObserver();
+    PictureInPictureControl_scheduleDocSync();
+    setTimeout(() => {
+        PictureInPictureControl_scheduleDocSync();
+    }, 250);
+}
+
 function PictureInPictureControl_showMenu(anchorBtn) {
+    PictureInPictureControl_ensureMenuPanel();
     PictureInPictureControl_cancelHideMenu();
     const panel = document.getElementById("ex-pip-menu-panel");
     if (!panel || !anchorBtn) return;
@@ -15206,6 +15264,18 @@ function VideoToolbarMenu_insertDom() {
                 <span class="vtoolbar-menu__item-label">画面滤镜</span>
                 ${VideoToolbarMenu_iconChevron}
             </button>
+            <button type="button" class="vtoolbar-menu__item" id="vtoolbar-menu-copy-live" role="menuitem">
+                <span class="vtoolbar-menu__item-icon">${VideoToolbarMenu_iconCopyLive}</span>
+                <span class="vtoolbar-menu__item-label">复制直播流地址</span>
+            </button>
+            <button type="button" class="vtoolbar-menu__item" id="vtoolbar-menu-audio-line" role="menuitem">
+                <span class="vtoolbar-menu__item-icon vtoolbar-menu__item-icon--compact">${VideoToolbarMenu_iconAudioLine}</span>
+                <span class="vtoolbar-menu__item-label">切换音频线路</span>
+            </button>
+            <button type="button" class="vtoolbar-menu__item" id="vtoolbar-menu-enhanced-pip" role="menuitem">
+                <span class="vtoolbar-menu__item-icon">${VideoToolbarMenu_iconEnhancedPip}</span>
+                <span class="vtoolbar-menu__item-label">加强版画中画</span>
+            </button>
             <div class="vtoolbar-menu__divider" role="separator"></div>
             <button type="button" class="vtoolbar-menu__item" id="vtoolbar-menu-expanel" role="menuitem">
                 <span class="vtoolbar-menu__item-icon">${VideoToolbarMenu_pokeballSvg}</span>
@@ -15269,6 +15339,9 @@ function VideoToolbarMenu_bindEvents() {
     const dropdown = root.querySelector(".vtoolbar-menu__dropdown");
     const filterHost = document.getElementById("ex-vtoolbar-filter-host");
     const filterBtn = document.getElementById("vtoolbar-menu-filter");
+    const copyLiveBtn = document.getElementById("vtoolbar-menu-copy-live");
+    const audioLineBtn = document.getElementById("vtoolbar-menu-audio-line");
+    const enhancedPipBtn = document.getElementById("vtoolbar-menu-enhanced-pip");
     const expanelBtn = document.getElementById("vtoolbar-menu-expanel");
     VideoToolbarMenu_bindHoverTarget(trigger, true);
     VideoToolbarMenu_bindHoverTarget(dropdown, false);
@@ -15276,6 +15349,19 @@ function VideoToolbarMenu_bindEvents() {
     filterBtn.addEventListener("click", e => {
         e.stopPropagation();
         VideoToolbarMenu_toggleFilterPanel();
+    });
+    copyLiveBtn.addEventListener("click", e => {
+        e.stopPropagation();
+        if ("function" === typeof CopyRealLive_copySelected) CopyRealLive_copySelected();
+    });
+    audioLineBtn.addEventListener("click", e => {
+        e.stopPropagation();
+        if ("function" === typeof AudioLine_switch) AudioLine_switch();
+    });
+    enhancedPipBtn.addEventListener("click", e => {
+        e.stopPropagation();
+        VideoToolbarMenu_close();
+        if ("function" === typeof PictureInPictureControl_launchEnhanced) PictureInPictureControl_launchEnhanced();
     });
     expanelBtn.addEventListener("click", e => {
         e.stopPropagation();
@@ -15349,6 +15435,12 @@ const VideoToolbarMenu_pokeballSvg = PokeballIcon_svg;
 const VideoToolbarMenu_iconFilter = `<svg t="1598941324196" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="3146"><path d="M921.6 766.634667L257.365333 102.4a68.266667 68.266667 0 0 0-96.597333 0L102.4 160.768a68.266667 68.266667 0 0 0 0 96.597333L766.634667 921.6a68.266667 68.266667 0 0 0 96.597333 0L921.6 863.232a68.266667 68.266667 0 0 0 0-96.597333zM139.605333 199.338667l59.733334-59.733334A13.312 13.312 0 0 1 208.896 136.533333a13.653333 13.653333 0 0 1 9.898667 4.096l83.968 82.944-79.189334 79.189334-83.968-83.968a13.653333 13.653333 0 0 1 0-19.456z m744.789334 625.322666l-59.733334 59.733334a13.312 13.312 0 0 1-9.557333 4.096 13.653333 13.653333 0 0 1-9.898667-4.096L262.144 341.333333 341.333333 262.144l543.061334 543.061333a13.653333 13.653333 0 0 1 0 19.456zM230.058667 589.824l-50.517334 92.501333-92.842666 50.858667 92.842666 50.517333 50.517334 92.842667 50.517333-92.842667 92.842667-50.517333-92.842667-50.858667-50.517333-92.501333zM541.013333 270.336l31.061334-57.344 57.344-31.402667-57.344-31.402666-31.061334-57.002667-31.402666 57.002667-57.344 31.402666 57.344 31.402667 31.402666 57.344zM827.392 377.173333l21.162667-38.912L887.466667 317.098667l-38.912-21.504-21.162667-38.912-21.504 38.912-38.570667 21.504 38.570667 21.162666 21.504 38.912z" p-id="3147" fill="#ffffff"></path></svg>`;
 
 const VideoToolbarMenu_iconChevron = `<svg class="vtoolbar-menu__chevron" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+
+const VideoToolbarMenu_iconCopyLive = `<svg class="icon" viewBox="0 0 1237 1024" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M648.448 946.347l0.256-1.622-0.256 1.622z m84.31 13.354c-0.769 4.608-0.769 4.608-4.182 13.483-8.533 16.768-8.533 16.768-49.835 22.784-24.149-14.293-24.149-14.293-27.605-22.613-2.475-5.718-2.475-5.718-3.541-9.387L476.416 335.36l-103.083 499.2c-1.109 5.12-1.109 5.12-4.821 13.27-6.827 12.117-6.827 12.117-35.285 22.527-30.294-7.253-30.294-7.253-38.742-19.37-4.522-8.15-4.522-8.15-6.058-13.227l-74.582-262.357H0v-85.334h278.272l45.781 161.11 104.022-503.424c1.024-4.694 1.024-4.694 4.394-12.502 6.102-11.989 6.102-11.989 35.968-23.338 31.83 8.533 31.83 8.533 39.254 20.736 4.053 7.808 4.053 7.808 5.376 12.544l165.888 609.237 113.92-716.885c0.896-5.248 0.896-5.248 4.864-14.592 9.088-15.574 9.088-15.574 44.928-22.4C868.48 12.587 868.48 12.587 873.6 22.443c3.285 6.912 3.285 6.912 4.523 11.52l112 446.549h221.738v85.333H923.563l-78.507-312.917-112.299 706.773z" fill="#ffffff"/></svg>`;
+
+const VideoToolbarMenu_iconAudioLine = `<svg class="icon" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M496 64A48 48 0 0 1 544 112v800a48 48 0 0 1-96 0v-800A48 48 0 0 1 496 64z m-224 128A48 48 0 0 1 320 240v544a48 48 0 0 1-96 0v-544A48 48 0 0 1 272 192z m448 0A48 48 0 0 1 768 240v544a48 48 0 0 1-96 0v-544A48 48 0 0 1 720 192z m-672 128A48 48 0 0 1 96 368v288a48 48 0 0 1-96 0v-288A48 48 0 0 1 48 320z m896 0a48 48 0 0 1 48 48v288a48 48 0 0 1-96 0v-288a48 48 0 0 1 48-48z" fill="#ffffff"/></svg>`;
+
+const VideoToolbarMenu_iconEnhancedPip = `<svg class="icon vtoolbar-menu__icon-pip" viewBox="3 5 18 12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="2" stroke="#ffffff" stroke-width="1.5"/><path d="M7 10h5.5M7 13h3.5" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"/></svg>`;
 
 var liveVideoNode;
 
@@ -17057,22 +17149,44 @@ function stt_deserialize(raw) {
 
 let scriptHookCallbackList = [];
 
+function applyInlineScriptHooks(node) {
+    if ("SCRIPT" !== node.tagName || node.src || !node.textContent) return node;
+    const inlineCallbacks = scriptHookCallbackList.filter(item => item.inline);
+    if (0 === inlineCallbacks.length) return node;
+    let content = node.textContent;
+    for (let i = 0; i < inlineCallbacks.length; i++) content = inlineCallbacks[i].callback(content);
+    if (content !== node.textContent) node.textContent = content;
+    return node;
+}
+
+function handleExternalScript(node, insertFn, targetNode) {
+    const src = node.src;
+    const callbacks = [];
+    for (let k = 0; k < scriptHookCallbackList.length; k++) {
+        const item = scriptHookCallbackList[k];
+        if (!item.inline && src.includes(item.url)) callbacks.push(item);
+    }
+    if (0 === callbacks.length) return false;
+    fetchAndReplace(src, callbacks, targetNode);
+    return true;
+}
+
 function initScriptHook() {
     const originalAppendChild = Node.prototype.appendChild;
+    const originalInsertBefore = Node.prototype.insertBefore;
     Node.prototype.appendChild = function(node) {
-        if ("SCRIPT" === node.tagName && node.src) {
-            const src = node.src;
-            const callbacks = [];
-            for (let k = 0; k < scriptHookCallbackList.length; k++) {
-                const item = scriptHookCallbackList[k];
-                if (src.includes(item.url)) callbacks.push(item);
-            }
-            if (callbacks.length > 0) {
-                fetchAndReplace(src, callbacks, this);
-                return document.createDocumentFragment();
-            }
+        if ("SCRIPT" === node.tagName) {
+            if (node.src && handleExternalScript(node, originalAppendChild, this)) return document.createDocumentFragment();
+            node = applyInlineScriptHooks(node);
         }
         return originalAppendChild.call(this, node);
+    };
+    Node.prototype.insertBefore = function(node, referenceNode) {
+        if ("SCRIPT" === node.tagName) {
+            if (node.src && handleExternalScript(node, originalInsertBefore, this)) return document.createDocumentFragment();
+            node = applyInlineScriptHooks(node);
+        }
+        return originalInsertBefore.call(this, node, referenceNode);
     };
 }
 
@@ -17082,10 +17196,7 @@ function fetchAndReplace(url, callbacks, targetNode) {
         url: url,
         onload: function(response) {
             let modifiedContent = response.responseText;
-            for (let m = 0; m < callbacks.length; m++) {
-                const callback = callbacks[m];
-                modifiedContent = callback.callback(modifiedContent);
-            }
+            for (let m = 0; m < callbacks.length; m++) modifiedContent = callbacks[m].callback(modifiedContent);
             const newScript = document.createElement("script");
             newScript.type = "text/javascript";
             newScript.textContent = modifiedContent;
