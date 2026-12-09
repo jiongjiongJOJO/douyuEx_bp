@@ -3,7 +3,7 @@
 // @name         DouyuEx-斗鱼直播间增强插件
 // @namespace    https://github.com/qianjiachun
 // @icon         data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB3aWR0aD0iMTA4cHgiIGhlaWdodD0iMTA4cHgiIHZpZXdCb3g9IjAgMCAxMDggMTA4IiB2ZXJzaW9uPSIxLjEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiPgogICAgPHRpdGxlPueyvueBteeQgzwvdGl0bGU+CiAgICA8ZyBpZD0i6aG16Z2iLTEiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxIiBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPgogICAgICAgIDxnIGlkPSLnsr7ngbXnkIMiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAuODMwNzY5LCAwLjgzMDc2OSkiIGZpbGwtcnVsZT0ibm9uemVybyI+CiAgICAgICAgICAgIDxwYXRoIGQ9Ik01My4xNjkyMzA3LDEwNi4zMzg0NjEgQzIzLjgyNzY5MjIsMTA2LjMzODQ2MSAwLDgyLjUxMDc2OTIgMCw1My4xNjkyMzA3IEMwLDUxLjAwMzA3NjkgMS43NzIzMDc3NSw0OS4yMzA3NjkyIDMuOTM4NDYxNSw0OS4yMzA3NjkyIEwzMy40NzY5MjMsNDkuMjMwNzY5MiBDMzUuNjQzMDc2OSw0OS4yMzA3NjkyIDM3LjQxNTM4NDUsNTEuMDAzMDc3IDM3LjQxNTM4NDYsNTMuMTY5MjMwNyBDMzcuNDE1Mzg0Niw2MS44MzM4NDYxIDQ0LjUwNDYxNTQsNjguOTIzMDc2OSA1My4xNjkyMzA3LDY4LjkyMzA3NjkgQzYxLjgzMzg0NjEsNjguOTIzMDc2OSA2OC45MjMwNzY5LDYxLjgzMzg0NjEgNjguOTIzMDc2OSw1My4xNjkyMzA3IEM2OC45MjMwNzY5LDUxLjAwMzA3NjkgNzAuNjk1Mzg0Niw0OS4yMzA3NjkyIDcyLjg2MTUzODUsNDkuMjMwNzY5MiBMMTAyLjQsNDkuMjMwNzY5MiBDMTA0LjU2NjE1NCw0OS4yMzA3NjkyIDEwNi4zMzg0NjEsNTEuMDAzMDc3IDEwNi4zMzg0NjEsNTMuMTY5MjMwNyBDMTA2LjMzODQ2MSw4Mi41MTA3NjkyIDgyLjUxMDc2OTIsMTA2LjMzODQ2MSA1My4xNjkyMzA3LDEwNi4zMzg0NjEgWiIgaWQ9Iui3r+W+hCIgZmlsbD0iIzMzMzYzQSI+PC9wYXRoPgogICAgICAgICAgICA8cGF0aCBkPSJNOC4wNzM4NDYxMiw1Ny4xMDc2OTIyIEMxMC4wNDMwNzY5LDgwLjI0NjE1MzcgMjkuNTM4NDYxNSw5OC40NjE1Mzg1IDUzLjE2OTIzMDcsOTguNDYxNTM4NSBDNzYuOCw5OC40NjE1Mzg1IDk2LjI5NTM4NDYsODAuMjQ2MTUzOSA5OC4yNjQ2MTU0LDU3LjEwNzY5MjIgTDc2LjUwNDYxNTQsNTcuMTA3NjkyMiBDNzQuNjMzODQ2MSw2OC4yMzM4NDYxIDY0Ljg4NjE1MzksNzYuOCA1My4xNjkyMzA3LDc2LjggQzQxLjQ1MjMwNzYsNzYuOCAzMS43MDQ2MTU0LDY4LjIzMzg0NjEgMjkuODMzODQ2MSw1Ny4xMDc2OTIyIEw4LjA3Mzg0NjEyLDU3LjEwNzY5MjIgWiIgaWQ9Iui3r+W+hCIgZmlsbD0iI0ZGRkZGRiI+PC9wYXRoPgogICAgICAgICAgICA8cGF0aCBkPSJNNTMuMTY5MjMwOCwzLjkzODQ2MTUgQzI1Ljk5Mzg0NjEsMy45Mzg0NjE1IDMuOTM4NDYxNSwyNS45OTM4NDYxIDMuOTM4NDYxNSw1My4xNjkyMzA3IEwzMy40NzY5MjMsNTMuMTY5MjMwNyBDMzMuNDc2OTIzLDQyLjMzODQ2MTUgNDIuMzM4NDYxNSwzMy40NzY5MjMgNTMuMTY5MjMwOCwzMy40NzY5MjMgQzY0LDMzLjQ3NjkyMyA3Mi44NjE1Mzg1LDQyLjMzODQ2MTUgNzIuODYxNTM4NSw1My4xNjkyMzA3IEwxMDIuNCw1My4xNjkyMzA3IEMxMDIuNCwyNS45OTM4NDYxIDgwLjM0NDYxNTQsMy45Mzg0NjE1IDUzLjE2OTIzMDgsMy45Mzg0NjE1IFoiIGlkPSLot6/lvoQiIGZpbGw9IiNENjA5MDkiPjwvcGF0aD4KICAgICAgICAgICAgPHBhdGggZD0iTTEwMi40LDU3LjEwNzY5MjIgTDcyLjg2MTUzODUsNTcuMTA3NjkyMiBDNzAuNjk1Mzg0Niw1Ny4xMDc2OTIyIDY4LjkyMzA3Nyw1NS4zMzUzODQ1IDY4LjkyMzA3NjksNTMuMTY5MjMwNyBDNjguOTIzMDc2OSw0NC41MDQ2MTU0IDYxLjgzMzg0NjEsMzcuNDE1Mzg0NiA1My4xNjkyMzA3LDM3LjQxNTM4NDYgQzQ0LjUwNDYxNTQsMzcuNDE1Mzg0NiAzNy40MTUzODQ2LDQ0LjUwNDYxNTQgMzcuNDE1Mzg0Niw1My4xNjkyMzA3IEMzNy40MTUzODQ2LDU1LjMzNTM4NDYgMzUuNjQzMDc2OSw1Ny4xMDc2OTIyIDMzLjQ3NjkyMyw1Ny4xMDc2OTIyIEwzLjkzODQ2MTUsNTcuMTA3NjkyMiBDMS43NzIzMDc2Miw1Ny4xMDc2OTIyIDAsNTUuMzM1Mzg0NSAwLDUzLjE2OTIzMDcgQzAsMjMuODI3NjkyMiAyMy44Mjc2OTIzLDAgNTMuMTY5MjMwNywwIEM4Mi41MTA3NjkyLDAgMTA2LjMzODQ2MSwyMy44Mjc2OTIyIDEwNi4zMzg0NjEsNTMuMTY5MjMwNyBDMTA2LjMzODQ2MSw1NS4zMzUzODQ2IDEwNC41NjYxNTQsNTcuMTA3NjkyMiAxMDIuNCw1Ny4xMDc2OTIyIFoiIGlkPSLot6/lvoQiIGZpbGw9IiMzMzM2M0EiPjwvcGF0aD4KICAgICAgICAgICAgPHBhdGggZD0iTTc2LjUwNDYxNTQsNDkuMjMwNzY5MyBMOTguMzYzMDc2OSw0OS4yMzA3NjkzIEM5Ni4yOTUzODQ2LDI2LjA5MjMwNzYgNzYuOCw3Ljg3NjkyMyA1My4xNjkyMzA3LDcuODc2OTIzIEMyOS41Mzg0NjE1LDcuODc2OTIzIDEwLjA0MzA3NjksMjYuMDkyMzA3NiA4LjA3Mzg0NjEyLDQ5LjIzMDc2OTMgTDI5LjkzMjMwNzYsNDkuMjMwNzY5MyBDMzEuNzA0NjE1NCwzOC4xMDQ2MTU0IDQxLjQ1MjMwNzYsMjkuNTM4NDYxNSA1My4xNjkyMzA3LDI5LjUzODQ2MTUgQzY0Ljg4NjE1MzksMjkuNTM4NDYxNSA3NC42MzM4NDYxLDM4LjEwNDYxNTQgNzYuNTA0NjE1NCw0OS4yMzA3NjkzIEw3Ni41MDQ2MTU0LDQ5LjIzMDc2OTMgWiIgaWQ9Iui3r+W+hCIgZmlsbD0iI0Q2MDkwOSI+PC9wYXRoPgogICAgICAgICAgICA8cGF0aCBkPSJNNTMuMTY5MjMwNyw3Ni44IEM0MC4xNzIzMDc2LDc2LjggMjkuNTM4NDYxNSw2Ni4xNjYxNTM5IDI5LjUzODQ2MTUsNTMuMTY5MjMwNyBDMjkuNTM4NDYxNSw0MC4xNzIzMDc2IDQwLjE3MjMwNzYsMjkuNTM4NDYxNSA1My4xNjkyMzA3LDI5LjUzODQ2MTUgQzY2LjE2NjE1MzksMjkuNTM4NDYxNSA3Ni44LDQwLjE3MjMwNzYgNzYuOCw1My4xNjkyMzA3IEM3Ni44LDY2LjE2NjE1MzkgNjYuMTY2MTUzOSw3Ni44IDUzLjE2OTIzMDcsNzYuOCBaIiBpZD0i6Lev5b6EIiBmaWxsPSIjMzMzNjNBIj48L3BhdGg+CiAgICAgICAgICAgIDxwYXRoIGQ9Ik01My4xNjkyMzA3LDM3LjQxNTM4NDYgQzQ0LjUwNDYxNTQsMzcuNDE1Mzg0NiAzNy40MTUzODQ2LDQ0LjUwNDYxNTQgMzcuNDE1Mzg0Niw1My4xNjkyMzA3IEMzNy40MTUzODQ2LDYxLjgzMzg0NjEgNDQuNTA0NjE1NCw2OC45MjMwNzY5IDUzLjE2OTIzMDcsNjguOTIzMDc2OSBDNjEuODMzODQ2MSw2OC45MjMwNzY5IDY4LjkyMzA3NjksNjEuODMzODQ2MSA2OC45MjMwNzY5LDUzLjE2OTIzMDcgQzY4LjkyMzA3NjksNDQuNTA0NjE1NCA2MS44MzM4NDYxLDM3LjQxNTM4NDYgNTMuMTY5MjMwNywzNy40MTUzODQ2IEw1My4xNjkyMzA3LDM3LjQxNTM4NDYgWiIgaWQ9Iui3r+W+hCIgZmlsbD0iI0ZGRkZGRiI+PC9wYXRoPgogICAgICAgICAgICA8cGF0aCBkPSJNNDMuMzIzMDc2OSw1My4xNjkyMzA3IEM0My4zMjMwNzY5LDU4LjYwNzExMTQgNDcuNzMxMzUwMSw2My4wMTUzODQ2IDUzLjE2OTIzMDcsNjMuMDE1Mzg0NiBDNTguNjA3MTExNCw2My4wMTUzODQ2IDYzLjAxNTM4NDYsNTguNjA3MTExNCA2My4wMTUzODQ2LDUzLjE2OTIzMDcgQzYzLjAxNTM4NDYsNDcuNzMxMzUwMSA1OC42MDcxMTE0LDQzLjMyMzA3NjkgNTMuMTY5MjMwNyw0My4zMjMwNzY5IEM0Ny43MzEzNTAxLDQzLjMyMzA3NjkgNDMuMzIzMDc2OSw0Ny43MzEzNTAxIDQzLjMyMzA3NjksNTMuMTY5MjMwNyBaIiBpZD0i6Lev5b6EIiBmaWxsPSIjMzMzNjNBIj48L3BhdGg+CiAgICAgICAgPC9nPgogICAgPC9nPgo8L3N2Zz4=
-// @version      2026.12.04.03
+// @version      2026.12.08.02
 // @description  弹幕循环发送 一键续牌 查看真实人数/查看主播数据 已播时长 一键签到(直播间/车队/鱼吧/客户端) 一键领取鱼粮(宝箱/气泡/任务) 一键寻宝 送出指定数量的礼物 一键清空背包 屏蔽广告 调节弹幕大小 自动更新 同屏画中画/多直播间小窗观看/可在斗鱼看多个平台直播 获取真实直播流地址 自动抢礼物红包 背包信息扩展 简洁模式 夜间模式 开播提醒 幻神模式 关键词回复 关键词禁言 自动谢礼物 自动抢宝箱 弹幕右键信息扩展 防止下播自动跳转 影院模式 直播时间流控制 弹幕投票 直播滤镜 直播音频流 账号多开/切换 显示粉丝牌获取日期 月消费数据显示 弹幕时速 相机截图录制gif 全景播放器 斗鱼视频下载/弹幕ass下载 直播画面局部缩放 全站抽奖信息 直播音效增强 阻止P2P上传 显示贡献榜贡献值 恢复弹幕显示 斗鱼视频弹幕高能进度条 检测弹幕是否发送成功 查看主播配置信息 自动网页全屏 自动最高画质 弹幕无限收藏 收藏弹幕搜索 支持弹幕带图片 屏蔽弹幕背景 弹幕+1 房间VIP到期提醒 自动钓鱼 防止自动暂停直播 恢复已关闭鱼吧 弹幕小尾巴 屏蔽重复弹幕 画质增强 画中画增强
 // @author       小淳
 // @match			*://*.douyu.com/0*
@@ -473,7 +473,6 @@ function initStyles() {
 .ex-arena-entering>span{display:inline-flex;align-items:center;gap:10px;padding:10px 16px;border:1px solid #526674;border-radius:9px;background:#14212c;color:#eff5f7;font:600 14px/1.5 "Inter","Microsoft YaHei",sans-serif;box-shadow:0 4px 18px #0004}
 .ex-arena-entering>span::before{content:"";width:13px;height:13px;border:2px solid #536673;border-top-color:#a4ede5;border-radius:50%;animation:ex-arena-enter-spin .8s linear infinite}
 @keyframes ex-arena-enter-spin{to{transform:rotate(1turn)}}
-@media(prefers-reduced-motion:reduce){.ex-arena-entering>span::before{animation:none}}
 .ex-arena-arrival .ex-arena-field{pointer-events:none}
 .ex-arena-ui *{box-sizing:border-box}
 .ex-arena-field{position:absolute;inset:0;background:#111a29;z-index:0;overflow:hidden;pointer-events:auto;touch-action:none;cursor:grab;outline:none}
@@ -2439,22 +2438,15 @@ function initStyles() {
     margin-left: 20px;
     cursor: pointer;
     background-size: contain;
-}:not([data-ex-arena-stage] *):has(> #js-player-controlbar[data-ex-room-idle="bottom"]:not(:hover, :active)) {
-    bottom: calc(-1 * var(--ex-room-bar-height)) !important;
-}
-:not([data-ex-arena-stage] *):has(> #js-player-controlbar[data-ex-room-idle="transform"]:not(:hover, :active)) {
-    transform: translateY(var(--ex-room-bar-height)) !important;
-}
-#js-player-controlbar:not([data-ex-arena-stage] *) {
-    transition: translate 200ms ease, opacity 200ms ease;
-}
-#js-player-controlbar[data-ex-room-idle="bar"]:not([data-ex-arena-stage] *):not(:hover, :active) {
-    translate: 0 100%;
+}/* Douyu toggles its CSS module's in__ class to slide the control bar. */
+:where([class^="player__"], [class*=" player__"])
+    :where([class^="case__"], [class*=" case__"]) > #js-player-controlbar:not([data-ex-arena-stage] *) {
     opacity: 0;
+    transition: opacity 200ms ease;
 }
-@media (prefers-reduced-motion: reduce) {
-    :not([data-ex-arena-stage] *):has(> #js-player-controlbar),
-    #js-player-controlbar:not([data-ex-arena-stage] *) { transition-duration: 0s !important; }
+:where([class^="player__"], [class*=" player__"]):is([class^="in__"], [class*=" in__"])
+    :where([class^="case__"], [class*=" case__"]) > #js-player-controlbar:not([data-ex-arena-stage] *) {
+    opacity: 1;
 }
 
 #ex-vtoolbar-menu {
@@ -4089,7 +4081,7 @@ function Arena_startSession(fresh, nodes, entryStatus, entryHost) {
     }
     function reveal() {
         if (closed) return;
-        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || !layer.animate) {
+        if (!layer.animate) {
             mount();
             return;
         }
@@ -4819,8 +4811,12 @@ function Arena_startSession(fresh, nodes, entryStatus, entryHost) {
                     startReactionCooldown(target, now);
                     if ("lightwave" === kind) return local.lightwave(seat);
                     if ("wave" === kind) return local.wave(seat);
+                    if ("chorus" === action) {
+                        voices.play(seat, 0, cat.ohVoice(profile));
+                        for (var voice of local.nearbyVoices(seat)) voices.play(voice.id, 0, cat.ohVoice(people.get(voice.id)), voice);
+                        return;
+                    }
                     if (null !== seat) effect(seat, kind, 0);
-                    if ("chorus" === action) for (var voice of local.nearbyVoices(seat)) voices.play(voice.id, 0, cat.ohVoice(people.get(voice.id)), voice);
                     if ("group-throw" === action) local.groupThrow(kind);
                     return;
                 }
@@ -5833,7 +5829,7 @@ function Arena_showEntryGuide(root) {
         event.stopPropagation();
         if ("Escape" === event.key) event.preventDefault();
     });
-    function dismiss() {
+    function dismiss(restoreToolbarFocus = true) {
         try {
             localStorage.setItem(ArenaEntryGuideSeenKey, String(ArenaEntryGuideVersion));
         } catch (error) {
@@ -5841,11 +5837,11 @@ function Arena_showEntryGuide(root) {
         }
         guide.close();
         guide.remove();
-        root.querySelector(".vtoolbar-menu__trigger")?.focus({
+        if (restoreToolbarFocus) root.querySelector(".vtoolbar-menu__trigger")?.focus({
             preventScroll: true
         });
     }
-    guide.querySelector("header button").addEventListener("click", dismiss);
+    guide.querySelector("header button").addEventListener("click", event => dismiss(0 === event.detail));
     Arena_bindEntryIntent(guide.querySelector(".ex-arena-guide-enter"));
     guide.querySelector(".ex-arena-guide-enter").addEventListener("click", () => {
         dismiss();
@@ -6894,6 +6890,37 @@ const ArenaDisplay = {
     depth: 10.62
 };
 
+const ArenaDeck = {
+    top: .675,
+    floor: -.15,
+    rimTop: .19,
+    rimScale: 1.026,
+    halfWidth: 13,
+    halfDepth: 9.5,
+    cornerX: 7,
+    cornerZ: 5,
+    walkoutX: 2.25,
+    walkouts: [ [ -19, -9.5 ], [ 9.5, 25 ] ],
+    boothInner: 6.6,
+    boothOuter: 11.15,
+    boothDepth: 6.5,
+    throwX: 5.4,
+    throwZ: 7.2,
+    slideX: 17.5,
+    slideZ: 17.2,
+    colors: [ 6545903, 16751458 ]
+};
+
+function Arena_deckHalfWidth(z) {
+    const {
+        halfWidth,
+        halfDepth,
+        cornerX,
+        cornerZ
+    } = ArenaDeck;
+    return halfWidth - Math.max(0, Math.abs(z) - cornerZ) * (halfWidth - cornerX) / (halfDepth - cornerZ);
+}
+
 function Arena_facePoint(face, x, y, offset = 0) {
     const a = face * Math.PI / 2, d = ArenaDisplay.depth + offset;
     return [ Math.cos(a) * x + Math.sin(a) * d, y, -Math.sin(a) * x + Math.cos(a) * d ];
@@ -6950,6 +6977,54 @@ class ArenaSurfaces {
         parent.add(mesh);
         return mesh;
     }
+}
+
+function Arena_stageLED(world, outline) {
+    const trim = new ArenaSurfaces(), travel = [];
+    const length = 2 * (14 + 10 + 2 * 7.5);
+    let distance = 0;
+    for (let i = 0; i < outline.length; i++) {
+        const [ x, z ] = outline[i], [ xx, zz ] = outline[(i + 1) % outline.length];
+        const color = 0 === i || 4 === i ? 8559542 : ArenaDeck.colors[x + xx < 0 ? 0 : 1];
+        trim.quad([ 1.002 * x, .525, 1.002 * z ], [ 1.002 * xx, .525, 1.002 * zz ], [ 1.002 * xx, .585, 1.002 * zz ], [ 1.002 * x, .585, 1.002 * z ], color);
+        const end = distance + Math.hypot(xx - x, zz - z) / length;
+        travel.push(distance, end, end, distance);
+        distance = end;
+    }
+    const ring = trim.mesh(world);
+    ring.name = "arena-stage-led";
+    ring.geometry.addAttribute("travel", new THREE.BufferAttribute(new Float32Array(travel), 1));
+    ring.material.dispose();
+    ring.material = new THREE.ShaderMaterial({
+        uniforms: {
+            sweep: {
+                value: -1
+            }
+        },
+        vertexColors: THREE.VertexColors,
+        side: THREE.DoubleSide,
+        vertexShader: `
+            attribute float travel;
+            varying float perimeter;
+            varying vec3 tint;
+            void main(){
+                perimeter=travel;
+                tint=color;
+                gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0);
+            }
+        `,
+        fragmentShader: `
+            uniform float sweep;
+            varying float perimeter;
+            varying vec3 tint;
+            void main(){
+                float gap=mod(sweep-perimeter+1.0,1.0);
+                float pulse=sweep<0.0?0.0:(1.0-smoothstep(0.015,0.16,gap))*(1.0-smoothstep(0.85,1.0,sweep));
+                gl_FragColor=vec4(mix(tint*0.52,mix(tint,vec3(1.0),0.64),pulse),1.0);
+            }
+        `
+    });
+    return ring;
 }
 
 function Arena_sign(parent, text, w, h, x, y, z, angle, background = "#172338", ink = "#eeeeeb") {
@@ -7535,38 +7610,63 @@ function* Arena_buildHall(world, room) {
     suiteFinishes.mount(world);
     yield;
     Arena_balconySigns(world, catalog);
-    stage.box(0, -.65, 0, 129, 1, 99, 1448224);
-    const outline = [ [ -7, -9.5 ], [ 7, -9.5 ], [ 13, -5 ], [ 13, 5 ], [ 7, 9.5 ], [ -7, 9.5 ], [ -13, 5 ], [ -13, -5 ] ];
+    stage.box(0, ArenaDeck.floor - .5, 0, 129, 1, 99, 1448224);
+    const {
+        cornerX,
+        cornerZ,
+        halfWidth,
+        halfDepth,
+        rimScale,
+        rimTop,
+        walkoutX,
+        walkouts
+    } = ArenaDeck;
+    const outline = [ [ -cornerX, -halfDepth ], [ cornerX, -halfDepth ], [ halfWidth, -cornerZ ], [ halfWidth, cornerZ ], [ cornerX, halfDepth ], [ -cornerX, halfDepth ], [ -halfWidth, cornerZ ], [ -halfWidth, -cornerZ ] ];
+    const stageLED = Arena_stageLED(world, outline);
     for (let i = 0; i < outline.length; i++) {
         const [ x, z ] = outline[i], [ xx, zz ] = outline[(i + 1) % outline.length];
-        stage.quad([ 0, .67, 0 ], [ x, .67, z ], [ xx, .67, zz ], [ 0, .67, 0 ], 11052705);
-        stage.quad([ x, .67, z ], [ xx, .67, zz ], [ xx, -.19, zz ], [ x, -.19, z ], 2568767);
-        stage.beam([ x, .62, z ], [ xx, .62, zz ], .035, 12757634);
+        const side = (scale, y, upperScale, upperY, tint) => stage.quad([ x * scale, y, z * scale ], [ xx * scale, y, zz * scale ], [ xx * upperScale, upperY, zz * upperScale ], [ x * upperScale, upperY, z * upperScale ], tint);
+        side(rimScale, ArenaDeck.floor, rimScale, rimTop, 2436409);
+        side(rimScale, rimTop, .984, .29, 3885145);
+        side(.984, .29, .984, .43, 1186083);
+        side(.984, .43, 1, .53, 4412522);
+        side(1, .53, 1, ArenaDeck.top, 2569286);
+        stage.quad([ 0, .666, 0 ], [ x, .666, z ], [ xx, .666, zz ], [ 0, .666, 0 ], 2436667);
     }
-    const halfDeck = z => 13 - 6 * Math.max(0, Math.abs(z) - 5) / 4.5;
-    for (let row = 0; row < 19; row++) {
-        const z = row - 9.5 + .014, zz = z + .972;
-        const clamp = (x, at) => Math.max(-halfDeck(at), Math.min(x, halfDeck(at)));
-        for (let col = -13; col < 13; col++) {
-            if (col >= Math.max(halfDeck(z), halfDeck(zz)) || col + 1 <= -Math.max(halfDeck(z), halfDeck(zz))) continue;
-            const x = col + .014, xx = x + .972;
-            stage.quad([ clamp(x, z), .675, z ], [ clamp(xx, z), .675, z ], [ clamp(xx, zz), .675, zz ], [ clamp(x, zz), .675, zz ], 14539215, 1 - .095 * Math.min(1, Math.hypot(.7 * x, z) / 12));
+    const rows = [ -9.5, -7.25, -5, -2.5, 0, 2.5, 5, 7.25, 9.5 ], y = ArenaDeck.top;
+    for (let row = 0; row < rows.length - 1; row++) {
+        const z = rows[row] + .018, zz = rows[row + 1] - .018;
+        const clamp = (x, z) => Math.max(.035 - Arena_deckHalfWidth(z), Math.min(x, Arena_deckHalfWidth(z) - .035));
+        for (let col = -5; col < 5; col++) {
+            const x = 2.6 * col + .018, xx = x + 2.564;
+            if (x >= Math.max(Arena_deckHalfWidth(z), Arena_deckHalfWidth(zz)) || xx <= -Math.max(Arena_deckHalfWidth(z), Arena_deckHalfWidth(zz))) continue;
+            stage.quad([ clamp(x, z), y, z ], [ clamp(xx, z), y, z ], [ clamp(xx, zz), y, zz ], [ clamp(x, zz), y, zz ], (row + col) % 2 === 0 ? 4739679 : 4410713, 1 - .12 * Math.min(1, Math.abs(col + .5) / 4));
         }
     }
-    stage.box(0, .335, 17, 4.5, .67, 16, 13816008);
-    stage.box(0, .335, -14, 4.5, .67, 10, 13816008);
-    const floorMark = Arena_sign(world, "SHANGHAI  /  MAJOR", 7, 1.5, 0, .685, 0, 0, "#d9d6cd", "#484642");
+    for (var [ start, end ] of walkouts) stage.box(0, .335, (start + end) / 2, 2 * walkoutX, .67, end - start, 3424078);
+    const floorMark = Arena_sign(world, "SHANGHAI  /  MAJOR", 7, 1.5, 0, .685, 0, 0, "#454f5b", "#95a4b4");
     floorMark.rotation.x = -Math.PI / 2;
     const players = [];
     for (var sign of [ -1, 1 ]) {
-        const edge = sign < 0 ? 5359570 : 15436127;
-        stage.box(6.6 * sign, .681, 0, .045, .012, 13, edge);
-        stage.box(8.6 * sign, .68, 6.52, 4.05, .02, .07, edge);
-        stage.box(8.6 * sign, .68, -6.52, 4.05, .02, .07, edge);
-        stage.box(9 * sign, .79, 0, 4.1, .24, 13, 6910331);
-        stage.box(11.08 * sign, .84, 0, .13, .13, 13, sign < 0 ? 6017243 : 15895904);
-        stage.box(2.17 * sign, .675, 17, .07, .018, 16, 9815499);
-        stage.box(2.17 * sign, .675, -14, .07, .018, 10, 9815499);
+        const edge = ArenaDeck.colors[sign < 0 ? 0 : 1];
+        stage.box(sign * ArenaDeck.boothInner, .681, 0, .065, .012, 2 * ArenaDeck.boothDepth, edge);
+        stage.box(8.85 * sign, .68, 6.52, 4.5, .02, .07, edge);
+        stage.box(8.85 * sign, .68, -6.52, 4.5, .02, .07, edge);
+        stage.box(9 * sign, .79, 0, 4.1, .24, 13, 2503489);
+        stage.box(11.08 * sign, .84, 0, .13, .13, 13, edge);
+        const front = 8.37 * sign, lip = 8.25 * sign;
+        stage.quad([ front, .92, -5.95 ], [ front, .92, 5.95 ], [ lip, 1.56, 5.43 ], [ lip, 1.56, -5.43 ], 3556953);
+        stage.quad([ lip, 1.56, -5.43 ], [ lip, 1.56, 5.43 ], [ 8.5 * sign, 1.66, 5.12 ], [ 8.5 * sign, 1.66, -5.12 ], 5662072);
+        for (let n = -2; n <= 2; n++) stage.box(8.28 * sign, 1.36, 2.1 * n, .27, .07, 1.84, edge);
+        for (const end of [ -1, 1 ]) {
+            stage.quad([ front, .92, 5.95 * end ], [ 10.8 * sign, .92, 6.42 * end ], [ 10.8 * sign, 1.37, 6.04 * end ], [ lip, 1.56, 5.43 * end ], 4280677);
+            stage.beam([ lip, 1.55, 5.43 * end ], [ 10.8 * sign, 1.38, 6.04 * end ], .035, edge);
+        }
+        for (const [ start, end ] of walkouts) {
+            const z = (start + end) / 2, span = end - start;
+            stage.box(1.93 * sign, .676, z, .09, .018, span, 8958667);
+            stage.box(2.12 * sign, .675, z, .028, .018, span, 5400962);
+        }
         players.push(...Arena_teamStations(world, stage, sign));
         yield;
     }
@@ -7576,6 +7676,18 @@ function* Arena_buildHall(world, room) {
         const bottom = display.y - display.height / 2, top = bottom + display.height;
         const half = display.width / 2;
         stage.quad(at(-half, bottom, 0), at(half, bottom, 0), at(half, top, 0), at(-half, top, 0), 1516343);
+        stage.quad(at(-half - .04, top + .06, .12), at(half + .04, top + .06, .12), at(half - .72, top + .94, .28), at(-half + .72, top + .94, .28), 3491677);
+        stage.quad(at(-half - .04, bottom - .07, .12), at(half + .04, bottom - .07, .12), at(half - .45, bottom - .34, .19), at(-half + .45, bottom - .34, .19), 3754850);
+        for (const sign of [ -1, 1 ]) {
+            const color = ArenaDeck.colors[sign < 0 ? 0 : 1];
+            stage.quad(at(sign * (half + .06), bottom - .12, .13), at(sign * (half + .55), bottom + .48, .2), at(sign * (half + .67), top - .59, .26), at(sign * (half + .06), top + .08, .13), 2832973);
+            stage.beam(at(sign * (half + .12), top + .15, .28), at(sign * (half - .57), top + .8, .31), .07, color);
+            stage.beam(at(sign * (half + .52), bottom + .58, .25), at(sign * (half + .6), bottom + 2.1, .29), .062, color);
+            for (let n = 0; n < 6; n++) {
+                const u = sign * (.45 + 1.48 * n);
+                stage.quad(at(u, top + .28, .32), at(u + 1.17 * sign, top + .28, .32), at(u + 1.33 * sign, top + .57, .32), at(u + .16 * sign, top + .57, .32), color, .64 + .06 * n);
+            }
+        }
         stage.beam(at(-half - .32, bottom - .2, 0), at(half + .32, bottom - .2, 0), .18, 3619655);
         stage.beam(at(-half - .32, top + .25, 0), at(half + .32, top + .25, 0), .24, 7438482);
         for (let k = -9; k < 10; k += 3) {
@@ -7620,7 +7732,8 @@ function* Arena_buildHall(world, room) {
         seatBanks: seatBanks,
         pickTargets: pickGroup.children,
         feedback: feedback,
-        players: players
+        players: players,
+        stageLED: stageLED
     };
 }
 
@@ -7693,6 +7806,8 @@ class ArenaScene {
             this.ids = [];
             this.makeCrowd();
             this.draw = this.draw.bind(this);
+            this.stageHits = new Map();
+            this.stageHit = this.stageHit.bind(this);
             field.appendChild(this.renderer.domElement);
             this.renderer.domElement.className = "ex-arena-world";
             this.bindVideo(screen.querySelector("video"));
@@ -7938,14 +8053,18 @@ class ArenaScene {
         } else if ("exterior" === place) {
             this.flight.set(52, 56, 139);
             target.y = 11;
-        } else if ("stage" === place) this.flight.set(3.2, 7.6, 16); else {
+        } else if ("stage" === place) {
+            target.y = 1.05;
+            const pullback = THREE.Math.clamp(1.28 / this.camera.aspect, 1, 2.2);
+            this.flight.set(7.9 * pullback, 7.65, 13.8 * pullback);
+        } else {
             this.flight.set(32, 72, 56);
             target.y = 6;
         }
         const dx = this.flight.x - target.x, dz = this.flight.z - target.z;
         this.yaw = Math.atan2(dx, dz);
         this.pitch = Math.atan2(target.y - this.flight.y, Math.hypot(dx, dz));
-        this.zoom = "stage" === place ? 67 : 56;
+        this.zoom = "stage" === place ? 69 : 56;
         this.invalidate();
     }
     advanceFlight(now) {
@@ -8063,6 +8182,11 @@ class ArenaScene {
     }
     resetEffects() {
         this.throws?.clear();
+        clearTimeout(this.glowTimer);
+        this.stageHits.clear();
+        this.lastStageHit = this.stageSweepAt = -(1 / 0);
+        this.stageBurst = false;
+        this.hall.stageLED.material.uniforms.sweep.value = -1;
         this.actions.clear();
         this.uniforms.wave.value = -20;
         this.uniforms.lightStart.value = -20;
@@ -8111,6 +8235,7 @@ class ArenaScene {
             this.uniforms.wave.value = start;
             this.uniforms.angle.value = this.location(id).angle;
             this.uniforms.direction.value = -1 === direction ? -1 : 1;
+            this.sweepStage(1e3 * start, performance.now());
         } else {
             const animation = "throw" === kind ? 3 : "scarf" === kind ? 2 : 1;
             this.actions.set(id, {
@@ -8280,6 +8405,22 @@ class ArenaScene {
         this.dirty = true;
         if (!this.frame && !this.closed && !document.hidden) this.frame = requestAnimationFrame(this.draw);
     }
+    sweepStage(at, now) {
+        if (this.lowDetail || now - at >= 900 || now - (this.stageSweepAt ?? -(1 / 0)) < 2e3) return;
+        this.stageSweepAt = at;
+    }
+    stageHit(id, hit, now) {
+        if (this.lowDetail) return;
+        if (hit - (this.lastStageHit ?? -(1 / 0)) > 350) this.stageBurst = false;
+        this.lastStageHit = Math.max(hit, this.lastStageHit ?? -(1 / 0));
+        for (var [ seat, at ] of this.stageHits) if (this.lastStageHit - at > 350) this.stageHits.delete(seat);
+        if (this.lastStageHit - hit > 350) return;
+        this.stageHits.set(id, Math.max(hit, this.stageHits.get(id) ?? -(1 / 0)));
+        if (this.stageHits.size >= 3 && !this.stageBurst) {
+            this.stageBurst = true;
+            this.sweepStage(this.lastStageHit, now);
+        }
+    }
     updateRenderQuality(now) {
         const dt = now - this.last;
         this.slow = (this.wasAnimating || this.drag?.moved) && dt > 24 && dt < 130 ? (this.slow || 0) + 1 : Math.max(0, (this.slow || 0) - 1);
@@ -8381,7 +8522,11 @@ class ArenaScene {
         roof.visible = roof.material.opacity > .001;
         roof.material.transparent = roof.material.opacity < 1;
         for (var panel of this.hall.feedback) panel.material.color.setHex(now < this.until ? 16760453 : 16777215);
-        this.throws?.update(now);
+        const details = !this.lowDetail;
+        this.throws?.update(now, this.stageHit, details);
+        if (!details) this.stageSweepAt = -(1 / 0);
+        const sweep = (now - (this.stageSweepAt ?? -(1 / 0))) / 900, sweeping = sweep >= 0 && sweep < 1;
+        this.hall.stageLED.material.uniforms.sweep.value = sweeping ? sweep : -1;
         this.renderer.render(this.world, this.camera);
         this.dirty = false;
         if (this.onFirstFrame) {
@@ -8391,10 +8536,14 @@ class ArenaScene {
         }
         this.last = now;
         const movingCrowd = "focus" !== this.mode && !this.hall.grounds.visible && (this.ids.length > 0 || this.near.size > 0);
-        this.wasAnimating = !!(movingCrowd || this.flyKeys.size || now < this.until || this.throws?.flights.length || this.transition || roof.material.opacity !== goal);
-        if (!this.frame && this.wasAnimating) this.frame = requestAnimationFrame(this.draw); else if (!this.frame && "focus" !== this.mode) this.glowTimer = setTimeout(() => {
-            if (!this.closed && !document.hidden && !this.frame) this.frame = requestAnimationFrame(this.draw);
-        }, this.lowDetail || !this.people.size ? 185 : 105);
+        this.wasAnimating = !!(movingCrowd || this.flyKeys.size || now < this.until || this.throws?.animating() || sweeping || this.transition || roof.material.opacity !== goal);
+        if (!this.frame && this.wasAnimating) this.frame = requestAnimationFrame(this.draw); else if (!this.frame) {
+            const idle = "focus" === this.mode ? 1 / 0 : this.lowDetail || !this.people.size ? 185 : 105;
+            const delay = Math.min(idle, (this.throws?.impacts?.nextExpiry ?? 1 / 0) - now);
+            if (Number.isFinite(delay)) this.glowTimer = setTimeout(() => {
+                if (!this.closed && !document.hidden && !this.frame) this.frame = requestAnimationFrame(this.draw);
+            }, Math.max(0, delay));
+        }
     }
     dispose() {
         this.closed = true;
@@ -8652,6 +8801,828 @@ class ArenaSeatPicker {
     }
 }
 
+const ArenaThrowLife = {
+    solid: 6e4,
+    stain: 2e4,
+    chips: 450,
+    settle: 1420,
+    settleGrace: 550
+};
+
+const ArenaThrowFade = {
+    solid: 760,
+    stain: 650,
+    chip: 140
+};
+
+const ArenaThrowStep = 1e3 / 60;
+
+const ArenaThrowContactSlop = .025;
+
+const ArenaThrowSupportReach = .82;
+
+const ArenaThrowStackLimit = 3;
+
+const ArenaThrowBatchSize = 48;
+
+const ArenaThrowProps = {
+    house: {
+        roll: 0,
+        scale: 1.25,
+        inverseMass: .52,
+        speed: 6.5,
+        bounce: 3.1,
+        support: .97,
+        footing: .44,
+        slope: .45
+    },
+    trophy: {
+        roll: 0,
+        scale: 1.34,
+        inverseMass: .83,
+        speed: 8.2,
+        bounce: 4.5,
+        support: .99,
+        footing: .48,
+        slope: .16
+    },
+    rose: {
+        roll: Math.PI / 2,
+        scale: 1.3,
+        inverseMass: 1.45,
+        speed: 9.4,
+        bounce: 2.6,
+        support: .95,
+        footing: .38,
+        slope: .2
+    }
+};
+
+const ArenaThrowSplats = {
+    tomato: {
+        base: 12006697,
+        body: 14960690,
+        pieces: 16409672,
+        radius: .91
+    },
+    egg: {
+        base: 13483397,
+        body: 15917483,
+        pieces: 16773591,
+        radius: .8
+    },
+    poop: {
+        base: 5713951,
+        body: 8406572,
+        pieces: 10707260,
+        radius: .74
+    }
+};
+
+function Arena_throwFade(now, end, duration) {
+    const t = Math.max(0, Math.min(1, (end - now) / duration));
+    return t * t * (3 - 2 * t);
+}
+
+function Arena_throwGround(x, z) {
+    const {
+        top,
+        floor,
+        halfDepth,
+        rimScale,
+        rimTop,
+        walkoutX,
+        walkouts
+    } = ArenaDeck;
+    const absX = Math.abs(x), absZ = Math.abs(z);
+    if (absZ <= halfDepth && absX <= Arena_deckHalfWidth(z)) return 0;
+    if (absX <= walkoutX && walkouts.some(([ start, end ]) => z >= start && z <= end)) return 0;
+    if (absZ <= halfDepth * rimScale && absX <= Arena_deckHalfWidth(z / rimScale) * rimScale) return rimTop - top;
+    return floor - top;
+}
+
+function Arena_throwSurface(base, x, z) {
+    const offset = ((x - base.x) ** 2 + (z - base.z) ** 2) / (base.radius * base.radius);
+    return base.y + base.supportHeight - base.height * base.prop.slope * offset;
+}
+
+function Arena_throwTemplate(geometry, roll = 0) {
+    const position = new Float32Array(9 * geometry.faces.length), color = new Float32Array(position.length);
+    const cos = Math.cos(roll), sin = Math.sin(roll);
+    let offset = 0, bottom = 1 / 0, top = -(1 / 0), radius = 0;
+    for (var face of geometry.faces) {
+        const n = face.normal;
+        const shade = .75 + .25 * Math.max(0, .34 * (n.x * cos - n.y * sin) + .8 * (n.x * sin + n.y * cos) + .49 * n.z);
+        for (var index of [ face.a, face.b, face.c ]) {
+            const v = geometry.vertices[index], x = v.x * cos - v.y * sin, y = v.x * sin + v.y * cos;
+            position[offset] = x;
+            color[offset++] = face.color.r * shade;
+            position[offset] = y;
+            color[offset++] = face.color.g * shade;
+            position[offset] = v.z;
+            color[offset++] = face.color.b * shade;
+            bottom = Math.min(bottom, y);
+            top = Math.max(top, y);
+            radius = Math.max(radius, x * x + v.z * v.z);
+        }
+    }
+    for (let i = 1; i < position.length; i += 3) position[i] -= bottom;
+    return {
+        position: position,
+        color: color,
+        bottom: bottom,
+        height: top - bottom,
+        radius: Math.sqrt(radius)
+    };
+}
+
+class ArenaThrowBatch {
+    constructor(world, name, vertices, {
+        poseCount = 0,
+        fadeDuration = 0
+    } = {}) {
+        const geometry = new THREE.BufferGeometry();
+        this.position = new THREE.BufferAttribute(new Float32Array(3 * vertices), 3).setDynamic(true);
+        this.color = new THREE.BufferAttribute(new Float32Array(3 * vertices), 3).setDynamic(true);
+        geometry.addAttribute("position", this.position);
+        geometry.addAttribute("color", this.color);
+        this.attributes = [ this.position, this.color ];
+        let material;
+        if (poseCount) {
+            this.poses = Array.from({
+                length: poseCount
+            }, () => new THREE.Vector4());
+            this.tiltAndScale = Array.from({
+                length: poseCount
+            }, () => new THREE.Vector2(0, 1));
+            this.poseIndex = new THREE.BufferAttribute(new Float32Array(vertices), 1).setDynamic(true);
+            geometry.addAttribute("poseIndex", this.poseIndex);
+            this.attributes.push(this.poseIndex);
+            material = new THREE.ShaderMaterial({
+                uniforms: {
+                    poses: {
+                        value: this.poses
+                    },
+                    tiltAndScale: {
+                        value: this.tiltAndScale
+                    }
+                },
+                vertexColors: THREE.VertexColors,
+                vertexShader: `
+                    uniform vec4 poses[${poseCount}];
+                    uniform vec2 tiltAndScale[${poseCount}];
+                    attribute float poseIndex;
+                    varying vec3 tint;
+                    void main(){
+                        tint=color;
+                        int index=int(poseIndex);
+                        vec4 pose=poses[index];
+                        float c=cos(pose.w),s=sin(pose.w);
+                        vec3 p=vec3(c*position.x+s*position.z,position.y,c*position.z-s*position.x);
+                        vec2 style=tiltAndScale[index];
+                        float lean=style.x;
+                        float lc=cos(lean),ls=sin(lean);
+                        p.xy=vec2(lc*p.x-ls*p.y,ls*p.x+lc*p.y);
+                        p=p*style.y+pose.xyz;
+                        gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.0);
+                    }
+                `,
+                fragmentShader: "varying vec3 tint; void main(){gl_FragColor=vec4(tint,1.0);}"
+            });
+        } else if (fadeDuration) {
+            this.fadeEnd = new THREE.BufferAttribute(new Float32Array(vertices), 1).setDynamic(true);
+            this.time = {
+                value: 0
+            };
+            geometry.addAttribute("fadeEnd", this.fadeEnd);
+            this.attributes.push(this.fadeEnd);
+            material = new THREE.ShaderMaterial({
+                uniforms: {
+                    now: this.time,
+                    fadeDuration: {
+                        value: fadeDuration
+                    }
+                },
+                vertexColors: THREE.VertexColors,
+                transparent: true,
+                depthWrite: false,
+                vertexShader: `
+                    uniform float now;
+                    uniform float fadeDuration;
+                    attribute float fadeEnd;
+                    varying vec3 tint;
+                    varying float opacity;
+                    void main(){
+                        tint=color;
+                        opacity=fadeEnd>0.0 ? smoothstep(0.0,fadeDuration,fadeEnd-now) : 1.0;
+                        gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0);
+                    }
+                `,
+                fragmentShader: `
+                    varying vec3 tint;
+                    varying float opacity;
+                    void main(){gl_FragColor=vec4(tint,opacity);}
+                `
+            });
+        } else material = new THREE.MeshBasicMaterial({
+            vertexColors: THREE.VertexColors
+        });
+        this.mesh = new THREE.Mesh(geometry, material);
+        if (fadeDuration) this.mesh.renderOrder = -1;
+        this.mesh.name = name;
+        this.mesh.frustumCulled = false;
+        world.add(this.mesh);
+        this.clear();
+    }
+    append(shape, x, y, z, cos, sin, scale = 1, poseIndex = 0, fadeEnd = 0) {
+        const points = this.position.array;
+        let offset = 3 * this.count;
+        this.color.array.set(shape.color, offset);
+        for (let i = 0; i < shape.position.length; i += 3) {
+            const px = shape.position[i], pz = shape.position[i + 2];
+            points[offset++] = x + (px * cos + pz * sin) * scale;
+            points[offset++] = y + shape.position[i + 1] * scale;
+            points[offset++] = z + (-px * sin + pz * cos) * scale;
+        }
+        const end = offset / 3;
+        this.poseIndex?.array.fill(poseIndex, this.count, end);
+        this.fadeEnd?.array.fill(fadeEnd, this.count, end);
+        this.count = end;
+    }
+    publish() {
+        this.mesh.visible = this.count > 0;
+        this.mesh.geometry.setDrawRange(0, this.count);
+        if (this.count) for (var attr of this.attributes) {
+            attr.updateRange.count = this.count * attr.itemSize;
+            attr.needsUpdate = true;
+        }
+    }
+    clear() {
+        this.count = 0;
+        this.publish();
+    }
+}
+
+class ArenaThrowGrid {
+    constructor(cellSize) {
+        this.cellSize = cellSize;
+        this.columns = Math.ceil(2 * ArenaDeck.slideX / cellSize);
+        this.rows = Math.ceil(2 * ArenaDeck.slideZ / cellSize);
+        this.cells = Array.from({
+            length: this.rows * this.columns
+        }, () => []);
+        this.nearby = [];
+    }
+    rebuild(items) {
+        for (var cell of this.cells) cell.length = 0;
+        for (let i = 0; i < items.length; i++) {
+            const item = items[i];
+            const col = Math.floor((item.x + ArenaDeck.slideX) / this.cellSize);
+            const row = Math.floor((item.z + ArenaDeck.slideZ) / this.cellSize);
+            this.cells[row * this.columns + col].push(i);
+        }
+    }
+    around(x, z) {
+        const col = Math.floor((x + ArenaDeck.slideX) / this.cellSize);
+        const row = Math.floor((z + ArenaDeck.slideZ) / this.cellSize);
+        const nearby = this.nearby;
+        nearby.length = 0;
+        for (let j = Math.max(0, row - 1); j <= Math.min(this.rows - 1, row + 1); j++) for (let i = Math.max(0, col - 1); i <= Math.min(this.columns - 1, col + 1); i++) for (var index of this.cells[j * this.columns + i]) nearby.push(index);
+        return nearby;
+    }
+}
+
+function Arena_stainModel(kind, style) {
+    const shape = new THREE.Geometry();
+    function puddle(x, z, y, radius, depth, tint, phase) {
+        const center = shape.vertices.length, count = 14;
+        shape.vertices.push(new THREE.Vector3(x, y + depth, z));
+        for (let i = 0; i < count; i++) {
+            const a = 2 * i * Math.PI / count, r = radius * (.83 + .14 * Math.sin(11.5 * i + phase) + .07 * Math.cos(3.5 * i));
+            shape.vertices.push(new THREE.Vector3(x + Math.cos(a) * r, y, z + Math.sin(a) * r * .83));
+        }
+        for (let i = 0; i < count; i++) {
+            const face = new THREE.Face3(center, center + 1 + (i + 1) % count, center + 1 + i);
+            face.color.setHex(tint);
+            shape.faces.push(face);
+        }
+    }
+    puddle(0, 0, 0, style.radius, .019, style.base, 2);
+    puddle(-.09, .04, .014, .76 * style.radius, "poop" === kind ? .103 : .03, style.body, 1);
+    for (let i = 0; i < 5; i++) {
+        const a = 2.4 * i, r = style.radius * (.69 + .12 * i);
+        puddle(Math.cos(a) * r, Math.sin(a) * r, 0, .1 + .026 * i, "poop" === kind ? .066 : .032, style.pieces, i);
+    }
+    if ("egg" === kind) {
+        puddle(.06, 0, .037, .255, .09, 16760120, 5);
+        puddle(.02, -.035, .105, .12, .028, 16766560, 5);
+        puddle(-.35, .19, .012, .19, .085, 16773591, 3);
+    }
+    shape.computeFaceNormals();
+    const template = Arena_throwTemplate(shape);
+    shape.dispose();
+    return template;
+}
+
+class ArenaThrowImpacts {
+    constructor(world, solidModel) {
+        this.solids = [];
+        this.stains = [];
+        this.chips = [];
+        this.retiringSolids = [];
+        this.retiringStains = [];
+        this.stackRoots = [];
+        this.solidLimit = 300;
+        this.stainLimit = 96;
+        this.chipLimit = 96;
+        this.stainSlots = new Uint8Array(2 * this.stainLimit);
+        this.solidModels = new Map(Object.entries(ArenaThrowProps).map(([ kind, prop ]) => [ kind, Arena_throwTemplate(solidModel(kind), prop.roll) ]));
+        const largestRadius = Math.max(...[ ...this.solidModels ].map(([ kind, shape ]) => shape.radius * ArenaThrowProps[kind].scale));
+        this.grid = new ArenaThrowGrid(2 * largestRadius);
+        const tallestSupport = Math.max(...[ ...this.solidModels ].map(([ kind, shape ]) => {
+            const {
+                scale,
+                support
+            } = ArenaThrowProps[kind];
+            return shape.height * scale * support;
+        }));
+        this.contactCeiling = ArenaDeck.top + tallestSupport * ArenaThrowStackLimit + .5;
+        this.stainModels = new Map();
+        this.chipModels = new Map();
+        for (var [ kind, style ] of Object.entries(ArenaThrowSplats)) {
+            this.stainModels.set(kind, Arena_stainModel(kind, style));
+            const chip = new THREE.TetrahedronGeometry(.19);
+            chip.scale(1, "egg" === kind ? .35 : .74, .68);
+            for (var face of chip.faces) face.color.setHex(style.pieces);
+            this.chipModels.set(kind, Arena_throwTemplate(chip));
+            chip.dispose();
+        }
+        const maxVertices = models => Math.max(...[ ...models.values() ].map(shape => shape.position.length / 3));
+        this.world = world;
+        this.verticesPerSolid = maxVertices(this.solidModels);
+        this.solidBatches = [];
+        while (this.solidBatches.length * ArenaThrowBatchSize < this.solidLimit) this.addSolidBatch();
+        this.stainBatch = new ArenaThrowBatch(world, "arena-throw-stains", this.stainSlots.length * maxVertices(this.stainModels), {
+            fadeDuration: ArenaThrowFade.stain
+        });
+        this.chipBatch = new ArenaThrowBatch(world, "arena-throw-fragments", this.chipLimit * maxVertices(this.chipModels));
+        this.nextExpiry = 1 / 0;
+        this.settleUntil = 0;
+    }
+    addSolidBatch() {
+        const batch = new ArenaThrowBatch(this.world, "arena-landed-throws-" + this.solidBatches.length, ArenaThrowBatchSize * this.verticesPerSolid, {
+            poseCount: ArenaThrowBatchSize
+        });
+        const group = {
+            batch: batch,
+            items: [],
+            dirty: false,
+            fading: 0
+        };
+        this.solidBatches.push(group);
+        return group;
+    }
+    bound(item) {
+        const maxX = ArenaDeck.slideX - item.radius, maxZ = ArenaDeck.slideZ - item.radius;
+        if (Math.abs(item.x) > maxX) {
+            const side = Math.sign(item.x);
+            item.x = side * maxX;
+            if (item.vx * side > 0) item.vx *= -.32;
+        }
+        if (Math.abs(item.z) > maxZ) {
+            const side = Math.sign(item.z);
+            item.z = side * maxZ;
+            if (item.vz * side > 0) item.vz *= -.32;
+        }
+    }
+    inBooth(item, x, z) {
+        const absX = Math.abs(x), radius = item.radius;
+        return Math.abs(z) < ArenaDeck.boothDepth + radius && absX + radius > ArenaDeck.boothInner && absX - radius < ArenaDeck.boothOuter;
+    }
+    blocked(item, x, z) {
+        return Arena_throwGround(x, z) > item.y + .035 || item.y < 1 && this.inBooth(item, x, z);
+    }
+    constrain(item, previousX, previousZ) {
+        this.bound(item);
+        if (!this.blocked(item, item.x, item.z)) return;
+        if (!this.blocked(item, previousX, item.z)) {
+            item.x = previousX;
+            item.vx *= -.42;
+        } else if (!this.blocked(item, item.x, previousZ)) {
+            item.z = previousZ;
+            item.vz *= -.42;
+        } else {
+            item.x = previousX;
+            item.z = previousZ;
+            item.vx *= -.42;
+            item.vz *= -.42;
+        }
+    }
+    fits(item, x, z, evicted) {
+        if (Math.abs(x) + item.radius > ArenaDeck.slideX || Math.abs(z) + item.radius > ArenaDeck.slideZ) return false;
+        if (this.inBooth(item, x, z)) return false;
+        for (var index of this.grid.around(x, z)) {
+            const other = this.solids[index];
+            if (other === item || other === evicted || other.base) continue;
+            const distance = item.radius + other.radius - ArenaThrowContactSlop;
+            const dx = x - other.x, dz = z - other.z;
+            if (dx * dx + dz * dz < distance * distance) return false;
+        }
+        return true;
+    }
+    findOpenFloor(item, evicted) {
+        this.grid.rebuild(this.solids);
+        if (this.fits(item, item.x, item.z, evicted)) return true;
+        for (let ring = 1; ring <= 36; ring++) {
+            const radius = .55 * ring, directions = 8 + 6 * ring;
+            for (let direction = 0; direction < directions; direction++) {
+                const angle = item.yaw + 2 * (direction + .5 * ring) * Math.PI / directions;
+                const x = item.x + Math.cos(angle) * radius, z = item.z + Math.sin(angle) * radius;
+                if (!this.fits(item, x, z, evicted)) continue;
+                item.x = x;
+                item.z = z;
+                return true;
+            }
+        }
+        return false;
+    }
+    supportAt(x, z, evicted) {
+        let support = null, nearest = 1 / 0, highest = -(1 / 0);
+        for (var base of this.solids) {
+            if (base.upper && base.upper !== evicted) continue;
+            const distance = (x - base.x) ** 2 + (z - base.z) ** 2;
+            if (distance > (base.radius * ArenaThrowSupportReach) ** 2) continue;
+            const height = Arena_throwSurface(base, x, z);
+            if (height < highest || height === highest && distance >= nearest) continue;
+            let lower = base;
+            while (lower && lower !== evicted) lower = lower.base;
+            if (lower) continue;
+            support = base;
+            nearest = distance;
+            highest = height;
+        }
+        return support;
+    }
+    stepStack(base) {
+        let moving = false;
+        while (base.upper) {
+            const item = base.upper;
+            const dx = item.x - base.x, dz = item.z - base.z;
+            const radius = base.radius, offset = Math.hypot(dx, dz) / radius;
+            if (offset > ArenaThrowSupportReach) {
+                this.detach(item);
+                item.leanSpeed += 3 * (-dx + .42 * dz);
+            } else {
+                const overhang = Math.max(0, offset - base.prop.footing);
+                const grip = overhang > 0 ? .085 : .25;
+                const slide = .8 * overhang / radius;
+                item.vx += (base.vx - item.vx) * grip + dx * slide;
+                item.vz += (base.vz - item.vz) * grip + dz * slide;
+                const y = Arena_throwSurface(base, item.x, item.z);
+                item.moving ||= Math.abs(item.y - y) > .001 || Math.abs(item.vx) + Math.abs(item.vz) > .045;
+                item.y = y;
+                item.vy = base.vy;
+            }
+            moving ||= item.moving;
+            base = item;
+        }
+        return moving;
+    }
+    detach(item) {
+        item.base.upper = null;
+        item.base = null;
+        item.moving = true;
+    }
+    wake(now) {
+        if (!this.settleUntil) this.slideTime = now - ArenaThrowStep;
+        this.settleUntil = Math.max(this.settleUntil, now + ArenaThrowLife.settle);
+    }
+    retireSolid(item, now, start = now) {
+        if (item.base) this.detach(item);
+        if (item.upper) {
+            this.detach(item.upper);
+            this.wake(now);
+        }
+        const end = start + ArenaThrowFade.solid;
+        if (end <= now) {
+            this.removeSolidGeometry(item);
+            return;
+        }
+        if (this.retiringSolids.length === this.solidLimit) this.removeSolidGeometry(this.retiringSolids.shift());
+        item.fadeEnd = end;
+        item.renderGroup.fading++;
+        this.retiringSolids.push(item);
+    }
+    removeSolidGeometry(item) {
+        const group = item.renderGroup;
+        group.items.splice(group.items.indexOf(item), 1);
+        if (item.fadeEnd) group.fading--;
+        group.dirty = true;
+    }
+    retireStain(item, now, start = now) {
+        const end = start + ArenaThrowFade.stain;
+        if (end <= now) this.stainSlots[item.slot] = 0; else {
+            if (this.retiringStains.length === this.stainLimit) this.stainSlots[this.retiringStains.shift().slot] = 0;
+            item.fadeEnd = end;
+            this.retiringStains.push(item);
+        }
+        this.stainsDirty = true;
+    }
+    stepSolids() {
+        const {
+            solids,
+            stackRoots
+        } = this;
+        let moving = false;
+        for (var item of solids) {
+            const base = item.base;
+            if (!base && item.upper) stackRoots.push(item);
+            const tilt = base ? .32 * (base.x - item.x + .42 * (item.z - base.z)) : 0;
+            item.lean += item.leanSpeed / 60;
+            item.leanSpeed = .83 * (item.leanSpeed + .6 * (tilt - item.lean));
+            const previousX = item.x, previousZ = item.z;
+            const speed = Math.abs(item.vx) + Math.abs(item.vz) + Math.abs(item.spin);
+            item.moving = base ? speed > .045 : speed > .11 || 0 !== item.vy || item.y > Arena_throwGround(previousX, previousZ);
+            if (!item.moving) continue;
+            moving = true;
+            item.x += item.vx / 60;
+            item.z += item.vz / 60;
+            item.yaw += item.spin / 60;
+            this.constrain(item, previousX, previousZ);
+            item.spin *= .92;
+            if (base) continue;
+            const floor = Arena_throwGround(item.x, item.z);
+            const drag = item.y > floor + .04 ? .979 : .941;
+            item.vx *= drag;
+            item.vz *= drag;
+            if (item.y > floor || 0 !== item.vy) {
+                item.y += item.vy / 60;
+                item.vy -= 25 / 60;
+                if (item.y <= floor) {
+                    item.y = floor;
+                    item.vy = item.vy < -2.2 ? .33 * -item.vy : 0;
+                }
+            }
+        }
+        for (var root of stackRoots) moving = this.stepStack(root) || moving;
+        stackRoots.length = 0;
+        if (!moving) return;
+        for (let pass = 0; pass < 2; pass++) {
+            this.grid.rebuild(solids);
+            for (let i = 0; i < solids.length; i++) {
+                const a = solids[i];
+                if (!a.moving) continue;
+                for (var j of this.grid.around(a.x, a.z)) {
+                    const b = solids[j];
+                    if (i === j || j < i && b.moving) continue;
+                    this.collide(a, b);
+                }
+            }
+        }
+    }
+    collide(a, b) {
+        if (a.base === b || b.base === a) return;
+        if (a.y > b.y + b.height || b.y > a.y + a.height) return;
+        const dx = b.x - a.x, dz = b.z - a.z, reach = a.radius + b.radius;
+        const squared = dx * dx + dz * dz;
+        if (squared >= reach * reach) return;
+        const distance = Math.sqrt(squared);
+        const nx = distance > 1e-4 ? dx / distance : -Math.cos(b.yaw);
+        const nz = distance > 1e-4 ? dz / distance : -Math.sin(b.yaw);
+        const invA = a.prop.inverseMass, invB = b.prop.inverseMass;
+        const relativeX = b.vx - a.vx, relativeZ = b.vz - a.vz;
+        const closing = relativeX * nx + relativeZ * nz;
+        if (closing < 0) {
+            const impulse = -1.54 * closing / (invA + invB);
+            a.vx -= nx * impulse * invA;
+            a.vz -= nz * impulse * invA;
+            b.vx += nx * impulse * invB;
+            b.vz += nz * impulse * invB;
+            const spin = Math.max(-4, Math.min(4, .65 * (relativeX * nz - relativeZ * nx)));
+            a.spin -= spin * invA;
+            b.spin += spin * invB;
+            const kick = Math.min(4.8, .54 * -closing), lean = .96 * nx + .69 * nz;
+            if (closing < -1.5) {
+                a.leanSpeed -= kick * lean * invA;
+                b.leanSpeed += kick * lean * invB;
+                if (a.y < Arena_throwGround(a.x, a.z) + .09) a.vy = Math.max(a.vy, kick * invA);
+                if (b.y < Arena_throwGround(b.x, b.z) + .09) b.vy = Math.max(b.vy, kick * invB);
+            }
+        }
+        a.moving = b.moving = true;
+        if (reach - distance > ArenaThrowContactSlop) {
+            const correction = Math.min(.32, .8 * (reach - distance - ArenaThrowContactSlop)) / (invA + invB);
+            const ax = a.x, az = a.z, bx = b.x, bz = b.z;
+            a.x -= nx * correction * invA;
+            a.z -= nz * correction * invA;
+            b.x += nx * correction * invB;
+            b.z += nz * correction * invB;
+            this.constrain(a, ax, az);
+            this.constrain(b, bx, bz);
+        }
+    }
+    stopSolids(interrupted) {
+        for (var item of this.solids) {
+            if (!item.base) {
+                const {
+                    x,
+                    y,
+                    z
+                } = item;
+                if (interrupted) this.findOpenFloor(item);
+                item.y = Arena_throwGround(item.x, item.z);
+                for (let upper = item.upper; upper; upper = upper.upper) {
+                    upper.x += item.x - x;
+                    upper.y += item.y - y;
+                    upper.z += item.z - z;
+                    this.bound(upper);
+                }
+            }
+            item.vx = item.vz = item.spin = 0;
+            item.vy = item.leanSpeed = 0;
+            item.moving = false;
+        }
+        this.settleUntil = 0;
+    }
+    arrive(item, now, details) {
+        if (item.expires <= now) return;
+        if (item.prop) {
+            const evicted = this.solids.length === this.solidLimit ? this.solids[0] : null;
+            if (evicted && evicted.hit > item.hit) return;
+            item.x = item.to.x;
+            item.z = item.to.z;
+            item.vx = item.vy = item.vz = item.spin = item.lean = item.leanSpeed = 0;
+            const animated = now - item.hit < 240;
+            const contact = this.supportAt(item.x, item.z, evicted);
+            let depth = 0;
+            for (let lower = contact; lower; lower = lower.base) depth++;
+            const balanced = contact && (item.x - contact.x) ** 2 + (item.z - contact.z) ** 2 <= (contact.radius * contact.prop.footing) ** 2;
+            const stacked = contact && depth < ArenaThrowStackLimit && (animated || balanced);
+            if (stacked) {
+                item.base = contact;
+                contact.upper = item;
+                item.y = Arena_throwSurface(contact, item.x, item.z);
+            } else {
+                if (!animated && !this.findOpenFloor(item, evicted)) return;
+                item.y = animated && contact ? Arena_throwSurface(contact, item.x, item.z) : Arena_throwGround(item.x, item.z);
+            }
+            if (animated) {
+                const dx = item.to.x - item.from.x, dz = item.to.z - item.from.z;
+                const speed = item.prop.speed / (Math.hypot(dx, dz) || 1);
+                const push = stacked ? .35 : 1;
+                item.vx = dx * speed * push;
+                item.vz = dz * speed * push;
+                item.spin = 2.6 * Math.sin(item.yaw);
+                item.leanSpeed = 3.6 * Math.cos(item.yaw);
+                if (!stacked) {
+                    item.vy = contact ? 1.8 : item.prop.bounce;
+                    if (Math.abs(item.z) > 8.25) item.vz = Math.sign(item.z) * (3.3 + .56 * Math.abs(item.vz));
+                }
+                this.wake(now);
+            }
+            if (evicted) this.retireSolid(this.solids.shift(), now);
+            const group = this.solidBatches.find(group => group.items.length < ArenaThrowBatchSize) ?? this.addSolidBatch();
+            item.renderGroup = group;
+            group.items.push(item);
+            group.dirty = true;
+            this.solids.push(item);
+            this.solids.sort((a, b) => a.hit - b.hit);
+        } else {
+            if (this.stains.length === this.stainLimit) {
+                if (this.stains[0].hit > item.hit) return;
+                this.retireStain(this.stains.shift(), now);
+            }
+            item.slot = this.stainSlots.indexOf(0);
+            this.stainSlots[item.slot] = 1;
+            this.stains.push(item);
+            this.stains.sort((a, b) => a.hit - b.hit);
+            this.stainsDirty = true;
+            if (details && now - item.hit < ArenaThrowLife.chips) this.scatter(item);
+        }
+        this.nextExpiry = Math.min(this.nextExpiry, item.expires);
+    }
+    scatter(item) {
+        const shape = this.chipModels.get(item.kind);
+        for (let i = 0; i < 6 && this.chips.length < this.chipLimit; i++) {
+            const a = item.yaw + i * Math.PI / 3, speed = ("poop" === item.kind ? .61 : 1) * (.57 + .085 * i);
+            this.chips.push({
+                item: item,
+                shape: shape,
+                dx: Math.cos(a) * speed,
+                dz: Math.sin(a) * speed,
+                height: .25 + .052 * i,
+                angle: a
+            });
+        }
+    }
+    expire(now) {
+        for (let i = this.retiringSolids.length - 1; i >= 0; i--) {
+            if (this.retiringSolids[i].fadeEnd > now) continue;
+            this.removeSolidGeometry(this.retiringSolids[i]);
+            this.retiringSolids.splice(i, 1);
+        }
+        for (let i = this.retiringStains.length - 1; i >= 0; i--) {
+            if (this.retiringStains[i].fadeEnd > now) continue;
+            this.stainSlots[this.retiringStains[i].slot] = 0;
+            this.retiringStains.splice(i, 1);
+            this.stainsDirty = true;
+        }
+        if (now < this.nextExpiry) return;
+        while (this.solids[0]?.expires <= now) {
+            const item = this.solids.shift();
+            this.retireSolid(item, now, item.expires);
+        }
+        while (this.stains[0]?.expires <= now) {
+            const item = this.stains.shift();
+            this.retireStain(item, now, item.expires);
+        }
+        this.nextExpiry = Math.min(this.solids[0]?.expires ?? 1 / 0, this.stains[0]?.expires ?? 1 / 0);
+    }
+    update(now) {
+        const settling = this.settleUntil > 0;
+        if (settling) if (now - this.slideTime > 240) this.stopSolids(true); else {
+            const steps = Math.min(4, Math.floor((now - this.slideTime + .001) / ArenaThrowStep));
+            for (let i = 0; i < steps; i++) this.stepSolids();
+            this.slideTime = Math.max(this.slideTime + steps * ArenaThrowStep, now - 4 * ArenaThrowStep);
+            if (now >= this.settleUntil) {
+                const falling = this.solids.some(item => !item.base && (0 !== item.vy || item.y > Arena_throwGround(item.x, item.z) + ArenaThrowContactSlop));
+                if (!falling || now >= this.settleUntil + ArenaThrowLife.settleGrace) this.stopSolids(false);
+            }
+        }
+        for (var group of this.solidBatches) {
+            const {
+                batch,
+                items,
+                dirty
+            } = group;
+            if (!dirty && !settling && !group.fading) continue;
+            if (dirty) batch.count = 0;
+            for (let index = 0; index < items.length; index++) {
+                const item = items[index];
+                if (dirty) batch.append(item.shape, 0, 0, 0, 1, 0, item.scale, index);
+                batch.poses[index].set(item.x, ArenaDeck.top + item.y, item.z, item.yaw);
+                const scale = item.fadeEnd ? Arena_throwFade(now, item.fadeEnd, ArenaThrowFade.solid) : 1;
+                batch.tiltAndScale[index].set(Math.max(-.36, Math.min(.36, item.lean)), scale);
+            }
+            if (dirty) {
+                batch.publish();
+                group.dirty = false;
+            }
+        }
+        const stains = this.stainBatch;
+        stains.time.value = now;
+        if (this.stainsDirty) {
+            stains.count = 0;
+            for (var item of this.retiringStains.concat(this.stains)) stains.append(this.stainModels.get(item.kind), item.to.x, ArenaDeck.top + .013 + 47e-5 * item.slot, item.to.z, item.cos, item.sin, 1, 0, item.fadeEnd);
+            stains.publish();
+            this.stainsDirty = false;
+        }
+        const batch = this.chipBatch;
+        if (!batch.count && !this.chips.length) return;
+        batch.count = 0;
+        let live = 0;
+        for (var chip of this.chips) {
+            const t = (now - chip.item.hit) / ArenaThrowLife.chips;
+            if (t >= 1) continue;
+            this.chips[live++] = chip;
+            const {
+                x,
+                z
+            } = chip.item.to, angle = chip.angle + 8 * t;
+            const scale = Arena_throwFade(now, chip.item.hit + ArenaThrowLife.chips, ArenaThrowFade.chip);
+            batch.append(chip.shape, x + chip.dx * t, ArenaDeck.top + .02 + 4 * chip.height * t * (1 - t), z + chip.dz * t, Math.cos(angle), Math.sin(angle), scale);
+        }
+        this.chips.length = live;
+        batch.publish();
+    }
+    animating() {
+        return !!(this.chips.length || this.retiringSolids.length || this.retiringStains.length || this.settleUntil);
+    }
+    clear() {
+        this.solids.length = this.stains.length = this.chips.length = 0;
+        this.retiringSolids.length = this.retiringStains.length = 0;
+        this.stainSlots.fill(0);
+        for (var group of this.solidBatches) {
+            group.items.length = 0;
+            group.dirty = false;
+            group.fading = 0;
+            group.batch.clear();
+        }
+        this.stainBatch.clear();
+        this.chipBatch.clear();
+        this.nextExpiry = 1 / 0;
+        this.settleUntil = 0;
+        this.stainsDirty = false;
+    }
+    dispose() {
+        for (var {
+            batch
+        } of this.solidBatches) Arena_disposeObject(batch.mesh);
+        Arena_disposeObject(this.stainBatch.mesh);
+        Arena_disposeObject(this.chipBatch.mesh);
+    }
+}
+
 class ArenaThrows {
     constructor(world) {
         this.world = world;
@@ -8661,6 +9632,7 @@ class ArenaThrows {
             shading: THREE.FlatShading
         });
         this.flights = [];
+        this.arrivals = [];
         this.limit = 96;
         const trails = new THREE.BufferGeometry(), colors = new Float32Array(6 * this.limit);
         this.points = new THREE.BufferAttribute(new Float32Array(6 * this.limit), 3).setDynamic(true);
@@ -8680,8 +9652,9 @@ class ArenaThrows {
         world.add(this.trails);
         this.tail = new THREE.Vector3();
     }
-    model(kind) {
-        if (this.geometry.has(kind)) return this.geometry.get(kind);
+    model(kind, resting = false) {
+        const key = resting && "house" !== kind ? kind + "-resting" : kind;
+        if (this.geometry.has(key)) return this.geometry.get(key);
         const result = new THREE.Geometry();
         function part(shape, tint, x, y, z, sx, sy, sz, rotation = 0) {
             const obj = new THREE.Object3D();
@@ -8709,17 +9682,18 @@ class ArenaThrows {
             egg.computeVertexNormals();
             part(egg, 16773073, 0, 0, 0, .34, .47, .34);
         } else if ("rose" === kind) {
-            part(new THREE.CylinderGeometry(.035, .042, .9, 8), 3703106, 0, -.14, 0, 1, 1, 1);
+            part(new THREE.CylinderGeometry(.035, .042, .9, resting ? 5 : 8), 3703106, 0, -.14, 0, 1, 1, 1);
             for (var side of [ -1, 1 ]) {
-                const leaf = new THREE.SphereGeometry(1, 8, 5);
+                const leaf = new THREE.SphereGeometry(1, resting ? 5 : 8, resting ? 3 : 5);
                 leaf.scale(.18, .055, .085);
                 leaf.rotateZ(.45 * side);
                 part(leaf, 5611076, .14 * side, -.12 + .1 * side, 0, 1, 1, 1);
             }
-            part(new THREE.SphereGeometry(1, 12, 8), 12064578, 0, .34, 0, .2, .24, .2);
-            for (let i = 0; i < 7; i++) {
-                const angle = 2 * i * Math.PI / 7;
-                part(new THREE.SphereGeometry(1, 10, 6), i % 2 ? 14822225 : 16074594, .17 * Math.sin(angle), .34 + .025 * Math.cos(2 * angle), .17 * Math.cos(angle), .16, .19, .079, angle);
+            part(new THREE.SphereGeometry(1, resting ? 7 : 12, resting ? 4 : 8), 12064578, 0, .34, 0, .2, .24, .2);
+            const petals = resting ? 5 : 7;
+            for (let i = 0; i < petals; i++) {
+                const angle = 2 * i * Math.PI / petals;
+                part(new THREE.SphereGeometry(1, resting ? 6 : 10, resting ? 3 : 6), i % 2 ? 14822225 : 16074594, .17 * Math.sin(angle), .34 + .025 * Math.cos(2 * angle), .17 * Math.cos(angle), .16, .19, .079, angle);
             }
         } else if ("poop" === kind) {
             part(new THREE.SphereGeometry(1, 14, 8), 8800303, 0, -.21, 0, .46, .22, .41);
@@ -8732,8 +9706,8 @@ class ArenaThrows {
             part(tip, 11954749, .02, .38, 0, 1, 1, 1);
         } else if ("trophy" === kind) {
             const profile = [ [ .07, -.15 ], [ .18, -.1 ], [ .28, .05 ], [ .35, .32 ], [ .35, .39 ], [ .3, .39 ], [ .25, .1 ], [ .09, -.06 ] ];
-            part(new THREE.LatheGeometry(profile.map(([ r, y ]) => new THREE.Vector2(r, y)), 20), 16761667, 0, 0, 0, 1, 1, 1);
-            for (const side of [ -1, 1 ]) part(new THREE.TorusGeometry(.19, .041, 7, 16), 16767847, .31 * side, .16, 0, .82, 1, 1);
+            part(new THREE.LatheGeometry(profile.map(([ r, y ]) => new THREE.Vector2(r, y)), resting ? 12 : 20), 16761667, 0, 0, 0, 1, 1, 1);
+            for (const side of [ -1, 1 ]) part(new THREE.TorusGeometry(.19, .041, resting ? 4 : 7, resting ? 9 : 16), 16767847, .31 * side, .16, 0, .82, 1, 1);
             part(new THREE.CylinderGeometry(.075, .1, .23, 12), 14193700, 0, -.25, 0, 1, 1, 1);
             part(new THREE.CylinderGeometry(.14, .26, .1, 14), 16761667, 0, -.4, 0, 1, 1, 1);
             part(new THREE.BoxGeometry(.56, .11, .43), 4602424, 0, -.49, 0, 1, 1, 1);
@@ -8741,52 +9715,101 @@ class ArenaThrows {
             part(new THREE.SphereGeometry(1, 12, 9), 16730421, 0, 0, 0, .45, .37, .45);
             for (let i = 0; i < 3; i++) part(new THREE.SphereGeometry(1, 6, 4), 5412421, 0, .34, 0, .075, .045, .29, i * Math.PI / 3);
         }
-        this.geometry.set(kind, result);
+        result.computeBoundingBox();
+        this.geometry.set(key, result);
         return result;
     }
     launch(id, seat, kind, age) {
         const duration = 1450 + id % 11 * 40;
         const release = 180;
-        if (age >= duration + release || this.flights.length >= this.limit) return;
-        const mesh = new THREE.Mesh(this.model(kind), this.material);
+        const life = ArenaThrowSplats[kind] ? ArenaThrowLife.stain : ArenaThrowLife.solid;
+        if (age >= duration + release + life || this.flights.length >= this.limit) return;
+        const now = performance.now(), start = now - age + release, hit = start + duration;
         const phase = 2.399963 * id, reach = 3.8 + id % 9 * .44;
+        const yaw = phase % (2 * Math.PI);
+        const clamp = (n, max) => Math.max(-max, Math.min(n, max));
+        const geometry = this.model(kind);
+        this.impacts ??= new ArenaThrowImpacts(this.world, solid => this.model(solid, true));
+        const prop = ArenaThrowProps[kind], shape = this.impacts.solidModels.get(kind);
+        const scale = prop?.scale ?? 1;
         const sin = Math.sin(seat.angle), cos = Math.cos(seat.angle);
         const from = new THREE.Vector3(seat.x - .45 * sin - .28 * cos, seat.y + 1.22, seat.z - .45 * cos + .28 * sin);
-        const to = new THREE.Vector3(Math.cos(phase) * reach, .8, Math.sin(phase) * reach);
-        mesh.position.copy(from);
-        mesh.visible = false;
-        this.world.add(mesh);
-        this.flights.push({
-            mesh: mesh,
+        const aimX = prop ? .71 * reach : reach, aimZ = prop ? reach * (id % 5 === 0 ? 1.57 : .94) : reach;
+        const to = new THREE.Vector3(clamp(Math.cos(phase) * aimX, ArenaDeck.throwX), ArenaDeck.top - (shape?.bottom ?? geometry.boundingBox.min.y) * scale, clamp(Math.sin(phase) * aimZ, prop ? ArenaDeck.halfDepth - .28 : ArenaDeck.throwZ));
+        const item = {
+            id: id,
+            kind: kind,
             from: from,
             to: to,
-            start: performance.now() - age + release,
+            start: start,
+            hit: hit,
             duration: duration,
-            arc: 5 + .18 * Math.hypot(from.x - to.x, from.z - to.z),
-            phase: phase
-        });
+            expires: hit + life,
+            yaw: yaw,
+            cos: Math.cos(yaw),
+            sin: Math.sin(yaw),
+            prop: prop,
+            shape: shape,
+            scale: scale,
+            radius: shape ? shape.radius * scale : 0,
+            height: shape ? shape.height * scale : 0
+        };
+        if (prop) item.supportHeight = item.height * prop.support;
+        item.arc = 5 + .18 * Math.hypot(from.x - to.x, from.z - to.z);
+        if (hit > now) {
+            item.mesh = new THREE.Mesh(geometry, this.material);
+            item.mesh.rotation.order = "YXZ";
+            item.mesh.visible = false;
+            this.world.add(item.mesh);
+        }
+        this.flights.push(item);
     }
     position(out, f, t) {
         out.copy(f.from).lerp(f.to, t);
         out.y += 4 * f.arc * t * (1 - t);
     }
-    update(now) {
+    update(now, onHit, details) {
+        const impacts = this.impacts;
+        if (!impacts) return;
+        impacts.expire(now);
+        const arrivals = this.arrivals;
         let vertices = 0;
         for (let i = this.flights.length - 1; i >= 0; i--) {
             const f = this.flights[i], t = (now - f.start) / f.duration;
-            if (t >= 1) {
-                this.world.remove(f.mesh);
+            if (f.mesh && now < f.hit) {
+                f.mesh.visible = t >= 0;
+                if (t < 0) continue;
+                this.position(f.mesh.position, f, t);
+                if (f.prop && f.hit - now < 100) {
+                    const head = f.mesh.position;
+                    const bottom = head.y + f.shape.bottom * f.scale;
+                    if (bottom < impacts.contactCeiling) {
+                        const evicted = impacts.solids.length === impacts.solidLimit ? impacts.solids[0] : null;
+                        const base = impacts.supportAt(head.x, head.z, evicted);
+                        if (base && bottom <= ArenaDeck.top + Arena_throwSurface(base, head.x, head.z)) {
+                            f.to.x = head.x;
+                            f.to.z = head.z;
+                            f.expires -= f.hit - now;
+                            f.hit = now;
+                        }
+                    }
+                }
+            }
+            if (now >= f.hit) {
+                f.mesh?.parent?.remove(f.mesh);
+                f.mesh = null;
                 this.flights.splice(i, 1);
+                arrivals.push(f);
                 continue;
             }
-            f.mesh.visible = t >= 0;
-            if (t < 0) continue;
-            this.position(f.mesh.position, f, t);
+            if (!f.mesh) continue;
             this.position(this.tail, f, Math.max(0, t - .072));
             this.points.setXYZ(vertices++, this.tail.x, this.tail.y, this.tail.z);
             const head = f.mesh.position;
             this.points.setXYZ(vertices++, head.x, head.y, head.z);
-            f.mesh.rotation.set(5.8 * t, f.phase + 3.6 * t, 2.1 * t);
+            const settle = Math.max(0, (t - .78) / .22), angle = f.yaw + 3.6 * t;
+            f.mesh.scale.setScalar(1 + (f.scale - 1) * settle);
+            f.mesh.rotation.set(5.8 * t + (2 * Math.PI - 5.8 * t) * settle, angle + (2 * Math.PI + f.yaw - angle) * settle, 2.1 * t * (1 - settle) + (f.prop?.roll ?? 0) * settle);
         }
         this.trails.visible = vertices > 0;
         this.trails.geometry.setDrawRange(0, vertices);
@@ -8794,14 +9817,29 @@ class ArenaThrows {
             this.points.updateRange.count = 3 * vertices;
             this.points.needsUpdate = true;
         }
+        if (arrivals.length) {
+            arrivals.sort((a, b) => a.hit - b.hit || a.id - b.id);
+            for (var f of arrivals) {
+                impacts.arrive(f, now, details);
+                if (now - f.hit <= 350) onHit(f.id, f.hit, now);
+            }
+            arrivals.length = 0;
+        }
+        impacts.update(now);
+    }
+    animating() {
+        return !!(this.flights.length || this.impacts?.animating());
     }
     clear() {
-        for (var f of this.flights) this.world.remove(f.mesh);
+        for (var f of this.flights) f.mesh?.parent?.remove(f.mesh);
         this.flights.length = 0;
         this.trails.visible = false;
+        this.trails.geometry.setDrawRange(0, 0);
+        this.impacts?.clear();
     }
     dispose() {
         this.clear();
+        this.impacts?.dispose();
         for (var g of this.geometry.values()) g.dispose();
         Arena_disposeObject(this.trails);
         this.material.dispose();
@@ -8886,10 +9924,14 @@ class ArenaVoices {
                 compressor.connect(this.output);
                 this.output.connect(ctx.destination);
                 this.syncVolume();
-                this.ready = Promise.all(ArenaOhSamples.map(sample => {
-                    const bytes = Uint8Array.from(atob(sample), c => c.charCodeAt(0));
-                    return ctx.decodeAudioData(bytes.buffer);
-                })).catch(() => null);
+                this.ready = Promise.all(ArenaOhSamples.map(async sample => {
+                    try {
+                        const bytes = Uint8Array.from(atob(sample), c => c.charCodeAt(0));
+                        return await ctx.decodeAudioData(bytes.buffer);
+                    } catch {
+                        return null;
+                    }
+                }));
             }
             if ("suspended" === this.context.state) this.context.resume().catch(() => {});
         } catch {}
@@ -8899,6 +9941,7 @@ class ArenaVoices {
         const buffers = await this.ready;
         if (!buffers || this.closed || generation !== this.generation || "running" !== this.context.state || !this.output.gain.value) return;
         const buffer = buffers[1 === sample || 2 === sample ? 1 : 0];
+        if (!buffer) return;
         const speaker = id === this.seat ? null : Arena_catalog().seat(id);
         const mouthY = speaker ? speaker.y + 1.35 : 0;
         const distance = speaker ? Math.hypot(speaker.x - this.ear.x, mouthY - this.ear.y, speaker.z - this.ear.z) : 0;
@@ -8948,7 +9991,7 @@ class ArenaVoices {
         const source = this.context.createBufferSource();
         source.buffer = buffer;
         source.playbackRate.value = voice?.rate ?? 1;
-        const gain = voice && this.context.createGain();
+        const gain = null != voice?.gain ? this.context.createGain() : null;
         let tail = source, filter, spatial;
         if (speaker) {
             spatial = this.context.createPanner();
@@ -17763,7 +18806,7 @@ function initPkg_Statistics() {
     s.parentNode.insertBefore(hm, s);
 }
 
-var curVersion = "2026.12.04.03";
+var curVersion = "2026.12.08.02";
 
 var isNeedUpdate = false;
 
@@ -21177,7 +22220,6 @@ function initPkg_VideoTools() {
         const controlbar = getValidDom([ ".right-e7ea5d", ".right-17e251" ]);
         if (controlbar) {
             clearInterval(timer);
-            VideoTools_bindControlbarAutoHide();
             liveVideoNode = document.querySelector(".layout-Player-videoEntity video");
             const versionLabel = document.querySelector(".disable-23f484");
             if (versionLabel) versionLabel.textContent = `DouyuEx_` + curVersion;
@@ -21187,51 +22229,6 @@ function initPkg_VideoTools() {
         videotools_num++;
         if (videotools_num >= 100) clearInterval(timer);
     }, 1500);
-}
-
-function VideoTools_bindControlbarAutoHide() {
-    const surface = "#js-player-video-case, .layout-Player-videoEntity, #js-player-controlbar";
-    let timer;
-    let activeBar;
-    function hide() {
-        clearTimeout(timer);
-        if (activeBar?.isConnected) {
-            const wrapper = activeBar.parentElement;
-            const motion = getComputedStyle(wrapper).transitionProperty.split(",").map(name => name.trim());
-            const slide = motion.includes("bottom") ? "bottom" : motion.includes("transform") ? "transform" : "bar";
-            wrapper.style.setProperty("--ex-room-bar-height", activeBar.offsetHeight + "px");
-            activeBar.setAttribute("data-ex-room-idle", slide);
-        }
-        activeBar = null;
-    }
-    function onActivity(event) {
-        if (arenaSession || !event.target.closest?.(surface)) return;
-        activeBar = document.getElementById("js-player-controlbar");
-        activeBar?.removeAttribute("data-ex-room-idle");
-        clearTimeout(timer);
-        timer = setTimeout(hide, 2e3);
-    }
-    const options = {
-        capture: true,
-        passive: true
-    };
-    document.addEventListener("pointermove", onActivity, options);
-    document.addEventListener("pointerdown", onActivity, options);
-    document.addEventListener("pointerout", event => {
-        if (activeBar && !event.relatedTarget?.closest?.(surface)) hide();
-    }, options);
-    function showFocusedControl(event) {
-        const bar = event.target.closest?.("#js-player-controlbar");
-        if (!bar || arenaSession) return;
-        clearTimeout(timer);
-        activeBar = bar;
-        bar.removeAttribute("data-ex-room-idle");
-    }
-    document.addEventListener("focusin", showFocusedControl, options);
-    document.addEventListener("keydown", showFocusedControl, options);
-    document.addEventListener("focusout", event => {
-        if (activeBar?.contains(event.target) && !activeBar.contains(event.relatedTarget)) hide();
-    }, options);
 }
 
 function initPkg_VideoTools_Module() {
